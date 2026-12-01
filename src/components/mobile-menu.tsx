@@ -14,7 +14,7 @@ export function MobileMenu({ includeSections = false }: { includeSections?: bool
     { to: "/gallery", label: tr("Photo gallery", "Galerie photos") },
     { to: "/location", label: tr("Location & views", "Situation et vues") },
     { to: "/getting-here", label: tr("Getting here", "Venir aux Cyclamens") },
-    { to: "/local-area", label: tr("Local area", "Le coin") },
+    { to: "/key-info", label: tr("Key Info", "Informations clés") },
     { to: "/book", label: tr("Check dates & book", "Dates et réservation") },
   ] as const;
 

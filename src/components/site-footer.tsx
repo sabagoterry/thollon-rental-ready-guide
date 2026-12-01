@@ -42,10 +42,7 @@ const quickFacts = [
     "Please minimize noise in the shared areas from 11:00 PM to 7:00 AM.",
     "Veuillez limiter le bruit dans les espaces communs entre 23 h 00 et 7 h 00.",
   ],
-  [
-    `Accessibility: ${houseRules.accessibilityShort}`,
-    `Accessibilité : ${houseRules.accessibilityShortFr}`,
-  ],
+  [`Accessibility: ${houseRules.accessibilityShort}`, `Accessibilité : ${houseRules.accessibilityShortFr}`],
 ] as const;
 
 export function SiteFooter() {
@@ -79,7 +76,7 @@ export function SiteFooter() {
             to="/local-area"
             className="underline-offset-4 transition hover:text-primary-foreground hover:underline"
           >
-            {tr("Local area", "Le coin")}
+            {tr("Key info", "Informations clés")}
           </Link>
           <Link to="/location" className="underline-offset-4 transition hover:text-white hover:underline">
             {tr("Location & views", "Situation et vues")}
@@ -107,7 +104,7 @@ export function SiteFooter() {
           className="grid content-start gap-2 text-center md:text-left"
         >
           <h3 className="text-xs font-semibold uppercase tracking-[0.3em] text-sunshine">
-            {tr("Local Area", "Le coin")}
+            {tr("Key Info", "Informations clés")}
           </h3>
           {aroundLinks
             .filter((l) => l.url)

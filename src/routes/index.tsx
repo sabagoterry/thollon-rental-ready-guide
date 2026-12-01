@@ -784,15 +784,13 @@ function Index() {
             </div>
           </div>
 
-          {/* Unified Local Area Call-to-Action Banner */}
+          {/* Unified Key Info Call-to-Action Banner */}
           <Link
-            to="/local-area"
+            to="/key-info"
             className="group flex flex-col items-center justify-between rounded-xl bg-[#5B8288] p-6 text-white shadow-sm transition-colors duration-200 hover:bg-[#4A6B70] sm:flex-row"
           >
             <div className="mb-4 text-center sm:mb-0 sm:text-left">
-              <h4 className="text-lg font-medium tracking-wide">
-                {tr("Local Area Insights", "Découvrir les environs")}
-              </h4>
+              <h4 className="text-lg font-medium tracking-wide">{tr("Key info", "Informations clés")}</h4>
               <p className="mt-1 text-xs text-teal-100">
                 {tr(
                   "Live webcams, ski info, dining, and day trips..",

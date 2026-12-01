@@ -52,9 +52,9 @@ export function LocalGuide({ standalone = false }: { standalone?: boolean }) {
     <section id="local-guide" className="band-ice">
       <div className="mx-auto max-w-6xl px-6 py-20">
         {standalone ? (
-          <h1 className="text-4xl text-primary md:text-5xl">{tr("Local Area", "Le coin")}</h1>
+          <h1 className="text-4xl text-primary md:text-5xl">{tr("Key Info", "Informations clés")}</h1>
         ) : (
-          <SectionHeading>{tr("Local Area", "Le coin")}</SectionHeading>
+          <SectionHeading>{tr("Key Info", "Informations clés")}</SectionHeading>
         )}
         <h4 className="mt-8 text-2xl text-primary">{tr("Key Info", "Infos clés")}</h4>
         <div className="mt-6 grid gap-x-12 gap-y-6 md:grid-cols-2">
