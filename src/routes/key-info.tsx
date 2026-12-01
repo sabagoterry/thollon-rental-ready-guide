@@ -6,7 +6,7 @@ import { LocalGuide } from "@/components/local-guide";
 import { SiteFooter } from "@/components/site-footer";
 import { useLang } from "@/lib/i18n";
 
-export const Route = createFileRoute("/local-area")({
+export const Route = createFileRoute("/key-info")({
   head: () => ({
     meta: [
       { title: "Key Info — Les Cyclamens, Thollon-les-Mémises" },

@@ -16,7 +16,7 @@ import { Route as BookRouteImport } from './routes/book'
 import { Route as DirectBookingRouteImport } from './routes/direct-booking'
 import { Route as GalleryRouteImport } from './routes/gallery'
 import { Route as GettingHereRouteImport } from './routes/getting-here'
-import { Route as LocalAreaRouteImport } from './routes/local-area'
+import { Route as KeyInfoRouteImport } from './routes/key-info'
 import { Route as LocationRouteImport } from './routes/location'
 import { Route as AuthenticatedOwnerRouteImport } from './routes/_authenticated/owner'
 import { Route as ApiGuestChatRouteImport } from './routes/api/guest-chat'
@@ -56,9 +56,9 @@ const GettingHereRoute = GettingHereRouteImport.update({
   path: '/getting-here',
   getParentRoute: () => rootRouteImport,
 } as any)
-const LocalAreaRoute = LocalAreaRouteImport.update({
-  id: '/local-area',
-  path: '/local-area',
+const KeyInfoRoute = KeyInfoRouteImport.update({
+  id: '/key-info',
+  path: '/key-info',
   getParentRoute: () => rootRouteImport,
 } as any)
 const LocationRoute = LocationRouteImport.update({
@@ -90,7 +90,7 @@ export interface FileRoutesByFullPath {
   '/direct-booking': typeof DirectBookingRoute
   '/gallery': typeof GalleryRoute
   '/getting-here': typeof GettingHereRoute
-  '/local-area': typeof LocalAreaRoute
+  '/key-info': typeof KeyInfoRoute
   '/location': typeof LocationRoute
   '/owner': typeof AuthenticatedOwnerRoute
   '/api/guest-chat': typeof ApiGuestChatRoute
@@ -103,7 +103,7 @@ export interface FileRoutesByTo {
   '/direct-booking': typeof DirectBookingRoute
   '/gallery': typeof GalleryRoute
   '/getting-here': typeof GettingHereRoute
-  '/local-area': typeof LocalAreaRoute
+  '/key-info': typeof KeyInfoRoute
   '/location': typeof LocationRoute
   '/owner': typeof AuthenticatedOwnerRoute
   '/api/guest-chat': typeof ApiGuestChatRoute
@@ -118,7 +118,7 @@ export interface FileRoutesById {
   '/direct-booking': typeof DirectBookingRoute
   '/gallery': typeof GalleryRoute
   '/getting-here': typeof GettingHereRoute
-  '/local-area': typeof LocalAreaRoute
+  '/key-info': typeof KeyInfoRoute
   '/location': typeof LocationRoute
   '/_authenticated/owner': typeof AuthenticatedOwnerRoute
   '/api/guest-chat': typeof ApiGuestChatRoute
@@ -133,7 +133,7 @@ export interface FileRouteTypes {
     | '/direct-booking'
     | '/gallery'
     | '/getting-here'
-    | '/local-area'
+    | '/key-info'
     | '/location'
     | '/owner'
     | '/api/guest-chat'
@@ -146,7 +146,7 @@ export interface FileRouteTypes {
     | '/direct-booking'
     | '/gallery'
     | '/getting-here'
-    | '/local-area'
+    | '/key-info'
     | '/location'
     | '/owner'
     | '/api/guest-chat'
@@ -160,7 +160,7 @@ export interface FileRouteTypes {
     | '/direct-booking'
     | '/gallery'
     | '/getting-here'
-    | '/local-area'
+    | '/key-info'
     | '/location'
     | '/_authenticated/owner'
     | '/api/guest-chat'
@@ -175,7 +175,7 @@ export interface RootRouteChildren {
   DirectBookingRoute: typeof DirectBookingRoute
   GalleryRoute: typeof GalleryRoute
   GettingHereRoute: typeof GettingHereRoute
-  LocalAreaRoute: typeof LocalAreaRoute
+  KeyInfoRoute: typeof KeyInfoRoute
   LocationRoute: typeof LocationRoute
   ApiGuestChatRoute: typeof ApiGuestChatRoute
   LovableEmailTransactionalPreviewRoute: typeof LovableEmailTransactionalPreviewRoute
@@ -232,11 +232,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof GettingHereRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/local-area': {
-      id: '/local-area'
-      path: '/local-area'
-      fullPath: '/local-area'
-      preLoaderRoute: typeof LocalAreaRouteImport
+    '/key-info': {
+      id: '/key-info'
+      path: '/key-info'
+      fullPath: '/key-info'
+      preLoaderRoute: typeof KeyInfoRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/location': {
@@ -289,7 +289,7 @@ const rootRouteChildren: RootRouteChildren = {
   DirectBookingRoute: DirectBookingRoute,
   GalleryRoute: GalleryRoute,
   GettingHereRoute: GettingHereRoute,
-  LocalAreaRoute: LocalAreaRoute,
+  KeyInfoRoute: KeyInfoRoute,
   LocationRoute: LocationRoute,
   ApiGuestChatRoute: ApiGuestChatRoute,
   LovableEmailTransactionalPreviewRoute: LovableEmailTransactionalPreviewRoute,

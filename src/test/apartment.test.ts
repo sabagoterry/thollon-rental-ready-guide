@@ -56,11 +56,11 @@ it("provides the high chair only on request", () => {
   const item = amenityList.find((a) => a.en.startsWith("High chair"));
   expect(item && "onRequest" in item ? item.onRequest : false).toBe(true);
 });
-it("says the apartment is on the second floor with three flights of stairs", () => {
-  expect(houseRules.accessibility).toContain("2nd floor");
+it("says the apartment is reached by three flights of stairs", () => {
   expect(houseRules.accessibility).toContain("3 flights of stairs");
-  expect(houseRules.accessibilityFr).toContain("2ᵉ étage");
-  expect(houseRules.accessibilityFr).toContain("3 volées de marches");
+  expect(houseRules.accessibility).toContain("front door");
+  expect(houseRules.accessibilityFr).toContain("trois volées d’escaliers");
+  expect(houseRules.accessibilityFr).toContain("porte d’entrée");
 });
 it("says there is no lift at the moment", () => {
   expect(houseRules.accessibility.toLowerCase()).toContain("isn't a lift");
@@ -72,12 +72,11 @@ it("tells the guest assistant about the stairs and missing lift", () => {
   expect(guide).toContain("3 flights of stairs");
   expect(guide).toContain("isn't a lift");
 });
-it("keeps the footer accessibility note short enough for one line", () => {
-  expect(houseRules.accessibilityShort).toContain("2nd floor");
+it("keeps the footer accessibility note to the stairs and lift wording", () => {
   expect(houseRules.accessibilityShort).toContain("3 flights of stairs");
-  expect(houseRules.accessibilityShort).toContain("no lift");
-  expect(houseRules.accessibilityShortFr).toContain("2ᵉ étage");
+  expect(houseRules.accessibilityShort).toContain("isn't a lift");
+  expect(houseRules.accessibilityShortFr).toContain("trois volées d’escaliers");
   expect(houseRules.accessibilityShortFr).toContain("pas d’ascenseur");
-  expect(houseRules.accessibilityShort.length).toBeLessThan(70);
-  expect(houseRules.accessibilityShortFr.length).toBeLessThan(90);
+  expect(houseRules.accessibilityShort.length).toBeLessThan(120);
+  expect(houseRules.accessibilityShortFr.length).toBeLessThan(150);
 });

@@ -73,7 +73,7 @@ export function SiteFooter() {
             {tr("Photo gallery", "Galerie photos")}
           </Link>
           <Link
-            to="/local-area"
+            to="/key-info"
             className="underline-offset-4 transition hover:text-primary-foreground hover:underline"
           >
             {tr("Key info", "Informations clés")}

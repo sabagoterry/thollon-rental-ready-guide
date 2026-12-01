@@ -27,7 +27,7 @@ export function HomeHeader() {
     { to: "/gallery", en: "Gallery", fr: "Galerie", image: galleryIcon },
     { to: "/location", en: "Location", fr: "Situation", image: localIcon },
     { to: "/getting-here", en: "Getting here", fr: "Venir", image: directionsIcon },
-    { to: "/key-info", en: "key Info", fr: "Informations clés", image: locationIcon },
+    { to: "/key-info", en: "Key Info", fr: "Informations clés", image: locationIcon },
     { href: "#ask", en: "Ask us", fr: "Questions", image: null },
   ] as const;
 
