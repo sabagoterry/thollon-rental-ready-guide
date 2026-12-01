@@ -4,7 +4,7 @@ import {
   BedDouble,
   ShowerHead,
   Sofa,
-  monitor-play,
+  MonitorPlay,
   Ruler,
   Mountain,
   Car,
@@ -189,7 +189,7 @@ const facts = [
   { icon: Mountain, en: `${balconies.length} Balconies`, fr: `${balconies.length} Balcons` },
   { icon: Ruler, en: "39 m² Living space", fr: "39 m² de surface" },
   { icon: Wifi, en: "Fibre Optic", fr: "Fibre optique" },
-  { icon: monitor-play, en: "Smart TV", fr: "Téléviseur connecté" },
+  { icon: MonitorPlay, en: "Smart TV", fr: "Téléviseur connecté" },
 ];
 
 const LocalIcons = [
