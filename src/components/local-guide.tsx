@@ -56,7 +56,12 @@ export function LocalGuide({ standalone = false }: { standalone?: boolean }) {
         ) : (
           <SectionHeading>{tr("Key Info", "Informations clés")}</SectionHeading>
         )}
-        <h4 className="mt-8 text-2xl text-primary">{tr("Key Info", "Infos clés")}</h4>
+        <h4 className="mt-8 text-2xl text-primary">
+          {tr(
+            "We've gathered an extensive list of resources to help you plan your trip.",
+            "Nous avons rassemblé une liste complète de ressources pour vous aider à planifier votre voyage.",
+          )}
+        </h4>
         <div className="mt-6 grid gap-x-12 gap-y-6 md:grid-cols-2">
           {essentials.map((item) => (
             <div key={item.name} className="flex items-start gap-4 border-b border-accent/30 pb-5">
