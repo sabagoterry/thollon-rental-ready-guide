@@ -67,7 +67,7 @@ import aquaParcLandImg from "@/assets/photos/AquaParcLand.png";
 
 //Site imagery
 import heroVideoAsset from "@/assets/videos/halo-drone.mp4";
-import floorplan3d from "@/assets/photos/Layout as a PNG Good to go.jpg";
+import floorplan3d from "@/assets/photos/Floor Plan at 281126.png";
 import LayoutNewImg from "@/assets/photos/Floor Plan at 281126.png";
 import telecabineWalkMap from "@/assets/photos/telecabine-walk-map.jpg";
 import { FloorplanCompass } from "@/components/floorplan-compass";
