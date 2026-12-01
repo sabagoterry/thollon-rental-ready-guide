@@ -807,9 +807,8 @@ function Index() {
       </section>
 
       <AvailabilityCalendar />
-      <GuestChat />
       <FindUs />
-
+      <GuestChat />
       <SiteFooter />
     </main>
   );
