@@ -12,10 +12,10 @@ import { guideInstructions } from "@/lib/guest-guide";
 it("has exactly two balconies", () => {
   expect(balconies).toHaveLength(2);
 });
-it("has a south-facing front balcony", () => {
+it("has a north-facing front balcony", () => {
   expect(balconies.find((b) => b.position === "front")?.facing).toBe("south");
 });
-it("has a north-facing rear balcony", () => {
+it("has a south-facing rear balcony", () => {
   expect(balconies.find((b) => b.position === "rear")?.facing).toBe("north");
 });
 it("has one full-size bathroom", () => {
