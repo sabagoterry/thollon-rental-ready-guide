@@ -68,7 +68,7 @@ import aquaParcLandImg from "@/assets/photos/AquaParcLand.png";
 //Site imagery
 import heroVideoAsset from "@/assets/videos/halo-drone.mp4";
 import floorplan3d from "@/assets/photos/Layout as a PNG Good to go.jpg";
-import LayoutNewImg from "@/assets/photos/Layout as a PNG Good to go.jpg";
+import LayoutNewImg from "@/assets/photos/Floor Plan at 281126.png";
 import telecabineWalkMap from "@/assets/photos/telecabine-walk-map.jpg";
 import { FloorplanCompass } from "@/components/floorplan-compass";
 import { Button } from "@/components/ui/button";
@@ -687,9 +687,11 @@ function Index() {
             <h3 className="mt-10 text-sm font-semibold uppercase tracking-[0.3em] text-primary">
               {tr("Amenities", "Équipements")}
             </h3>
-            <ul className="mt-4 grid grid-cols-2 gap-x-6 gap-y-2 text-muted-foreground">
+            <ul className="mt-4 columns-1 sm:columns-2 gap-x-6 space-y-2 text-muted-foreground">
               {amenityList.map((a) => (
-                <li key={a.en}>{fr ? a.fr : a.en}</li>
+                <li key={a.en} className="break-inside-avoid">
+                  {fr ? a.fr : a.en}
+                </li>
               ))}
             </ul>
           </div>
