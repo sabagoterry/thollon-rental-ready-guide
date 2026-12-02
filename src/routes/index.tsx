@@ -413,6 +413,12 @@ function Gallery() {
         <Link to="/location">
           <span className="text-sm uppercase">{tr("Location", "Situation")}</span>
           <span className="text-3xl md:text-4xl">{tr("Location and views", "Situation et vues")}</span>
+          <span className="max-w-2xl text-sm font-normal opacity-90">
+            {tr(
+              "Uncrowded local slopes with lift passes at a fraction of mega-resort prices — plus Châtel, Morzine, and Avoriaz within 45–50 minutes.",
+              "Des pistes fluides et des forfaits bien plus abordables que dans les grandes stations — avec Châtel, Morzine et Avoriaz à 45–50 minutes.",
+            )}
+          </span>
           <span className="flex items-center gap-2">
             {tr("Take a look", "Jeter un œil")} <ArrowRight className="size-4" />
           </span>
