@@ -645,11 +645,11 @@ function Index() {
             </div>
             <GalleryLink className="justify-self-start sm:justify-self-end" />
           </div>
-          <div className="mt-10 grid grid-cols-2 gap-x-6 gap-y-8 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-8">
+          <div className="mt-10 grid grid-cols-3 gap-x-4 gap-y-10 xl:grid-cols-9">
             {facts.map(({ icon: Icon, en, fr: french }) => (
               <div key={en} className="flex flex-col items-center gap-3 text-center">
-                <Icon aria-hidden="true" className="size-9 text-primary" strokeWidth={1.8} />
-                <span className="text-sm text-foreground">{tr(en, french)}</span>
+                <Icon aria-hidden="true" className="size-8 text-primary sm:size-9" strokeWidth={1.8} />
+                <span className="text-xs leading-snug text-foreground sm:text-sm">{tr(en, french)}</span>
               </div>
             ))}
           </div>
