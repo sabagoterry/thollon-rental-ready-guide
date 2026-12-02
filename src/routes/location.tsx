@@ -141,8 +141,18 @@ const shots: Shot[] = [
     season: "winter",
   },
   { src: pisteLake, alt: "The piste running down past snowy trees", caption: "Down the piste", season: "winter" },
-  { src: widePiste, alt: "Wide open snow slope under a blue sky", caption: "Open slopes", season: "winter" },
-  { src: winterCliffs, alt: "Snow-covered cliffs above the forest", caption: "Snow on the cliffs", season: "winter" },
+  {
+    src: widePiste,
+    alt: "Wide open snow slope under a blue sky",
+    caption: "open slopes with a lake view",
+    season: "winter",
+  },
+  {
+    src: winterCliffs,
+    alt: "The Snow-covered Montagne des Mémises, above the forest",
+    caption: "Snow on the cliffs",
+    season: "winter",
+  },
   {
     src: meadowCliffs,
     alt: "Green meadow beneath the limestone cliffs",
