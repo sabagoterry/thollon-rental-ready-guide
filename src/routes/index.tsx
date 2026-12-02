@@ -411,16 +411,20 @@ function Gallery() {
       {/* Location Link Button Banner */}
       <Button asChild className="h-auto w-full min-w-0 flex-col items-start gap-3 whitespace-normal p-8 text-left">
         <Link to="/location">
-          <span className="text-sm uppercase">{tr("Location", "Situation")}</span>
-          <span className="text-3xl md:text-4xl">{tr("Location and views", "Situation et vues")}</span>
-          <span className="max-w-2xl text-sm font-normal opacity-90">
-            {tr(
-              "Uncrowded local slopes with lift passes at a fraction of mega-resort prices — plus Châtel, Morzine, and Avoriaz within 45–50 minutes.",
-              "Des pistes fluides et des forfaits bien plus abordables que dans les grandes stations — avec Châtel, Morzine et Avoriaz à 45–50 minutes.",
-            )}
-          </span>
-          <span className="flex items-center gap-2">
-            {tr("Take a look", "Jeter un œil")} <ArrowRight className="size-4" />
+          <span className="grid w-full grid-cols-1 items-center gap-6 md:grid-cols-2">
+            <span className="flex min-w-0 flex-col items-start gap-3 text-left">
+              <span className="text-sm uppercase">{tr("Location", "Situation")}</span>
+              <span className="text-3xl md:text-4xl">{tr("Location and views", "Situation et vues")}</span>
+              <span className="flex items-center gap-2">
+                {tr("Take a look", "Jeter un œil")} <ArrowRight className="size-4" />
+              </span>
+            </span>
+            <span className="min-w-0 text-left text-2xl font-normal leading-snug opacity-90 md:text-3xl">
+              {tr(
+                "Uncrowded local slopes with lift passes at a fraction of mega-resort prices — plus Châtel, Morzine, and Avoriaz within 45–50 minutes.",
+                "Des pistes fluides et des forfaits bien plus abordables que dans les grandes stations — avec Châtel, Morzine et Avoriaz à 45–50 minutes.",
+              )}
+            </span>
           </span>
         </Link>
       </Button>
