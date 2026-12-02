@@ -30,8 +30,6 @@ import balconyForest from "@/assets/photos/balcony-forest.jpg";
 import balconyTrees from "@/assets/photos/balcony-trees.jpg";
 import lakeWater from "@/assets/photos/lake-water.jpg";
 import pisteChairlift from "@/assets/photos/piste-chairlift.jpg";
-import skiersLake from "@/assets/photos/skiers-lake.jpg";
-import pisteLake from "@/assets/photos/piste-lake.jpg";
 import widePiste from "@/assets/photos/wide-piste.jpg";
 import balconySunset from "@/assets/photos/balcony-sunset.jpg";
 import winterCliffs from "@/assets/photos/winter-cliffs.jpg";
@@ -135,13 +133,6 @@ const shots: Shot[] = [
     season: "winter",
   },
   {
-    src: skiersLake,
-    alt: "Skiers on the piste with the lake behind",
-    caption: "Skiers with a lake view",
-    season: "winter",
-  },
-  { src: pisteLake, alt: "The piste running down past snowy trees", caption: "Down the piste", season: "winter" },
-  {
     src: widePiste,
     alt: "Wide open snow slope under a blue sky",
     caption: "open slopes with a lake view",
@@ -150,7 +141,7 @@ const shots: Shot[] = [
   {
     src: winterCliffs,
     alt: "The Snow-covered Montagne des Mémises, above the forest",
-    caption: "Snow on the cliffs",
+    caption: "Montagne des Mémises covered in snow",
     season: "winter",
   },
   {
@@ -179,8 +170,6 @@ const photoGroups = [
       mountainForest,
       lakePanorama,
       pisteChairlift,
-      skiersLake,
-      pisteLake,
       widePiste,
       meadowCliffs,
       valleyRidge,
