@@ -3,7 +3,7 @@ import { Link } from "@tanstack/react-router";
 import { LogoMark } from "@/components/logo-mark";
 import { LanguageToggle } from "@/components/language-toggle";
 import { Button } from "@/components/ui/button";
-import { House, MessageCircle, Ticket } from "lucide-react";
+import { MessageCircle, Ticket } from "lucide-react";
 import { DEFAULT_AIRBNB_BOOKING_URL } from "@/lib/booking";
 import directionsIcon from "@/assets/navigation-directions.png";
 import localIcon from "@/assets/navigation-local-area.png";
@@ -81,11 +81,6 @@ export function HomeHeader() {
           aria-label={tr("Sections", "Sections")}
           className="fixed right-3 top-24 z-40 hidden flex-col items-end gap-2 md:flex"
         >
-          <Button asChild variant="outline" size="icon" className="size-12 rounded-full shadow-lg">
-            <Link to="/" aria-label={tr("Home", "Accueil")} title={tr("Home", "Accueil")}>
-              <House aria-hidden="true" className="size-7!" />
-            </Link>
-          </Button>
           {sections.map((s) => {
             const label = tr(s.en, s.fr);
             const icon = s.image ? (

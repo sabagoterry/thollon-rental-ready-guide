@@ -122,7 +122,7 @@ export function GuestChat() {
             {messages.map((m, i) => m.role === 'user'
               ? <div key={i} className="ml-auto w-fit max-w-[85%] rounded-md band-lake px-4 py-2 text-primary-foreground">{m.content}</div>
               : <div key={i} className="flex gap-3">
-                  <LogoMark compact />
+                  <LogoMark size="sm" />
                   <div className={`prose prose-sm max-w-none pt-1 ${m.error ? 'text-destructive' : 'text-foreground'}`}>
                     {m.content ? <ReactMarkdown components={{ a: props => <a {...props} target="_blank" rel="noopener noreferrer" className="text-primary underline" /> }}>{m.content}</ReactMarkdown>
                       : <LoaderCircle className="size-4 animate-spin text-muted-foreground motion-reduce:animate-none" aria-label={tr('Thinking', 'Réflexion')} />}

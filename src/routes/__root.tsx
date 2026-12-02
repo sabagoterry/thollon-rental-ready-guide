@@ -13,6 +13,7 @@ import { useEffect, type ReactNode } from "react";
 import appCss from "../styles.css?url";
 import { BackgroundMusic } from "@/components/background-music";
 import { FloatingBookButton } from "@/components/floating-book-button";
+import { FloatingHomeLogo } from "@/components/floating-home-logo";
 import { LanguageProvider } from "@/lib/i18n";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 
@@ -124,6 +125,7 @@ function RootComponent() {
         <Outlet />
         <BackgroundMusic />
         <FloatingBookButton />
+        <FloatingHomeLogo />
       </LanguageProvider>
     </QueryClientProvider>
   );
