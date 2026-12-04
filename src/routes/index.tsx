@@ -138,9 +138,9 @@ const rooms = [
     nameFr: "Cuisine",
     size: "",
     img: kitchen,
-    text: "Microwave oven, 2 hobs, 2 fridge/freezers, slow cooker, air fryer, toaster, coffee machine and kettle.",
+    text: "The open plan kitchen is small but well stocked with plenty of cookware and tableware. There is a microwave oven, 2 induction hobs, 2 fridge/freezers (one in the living room), a slow cooker, an air fryer, toaster, coffee machine and kettle. ",
     textFr:
-      "Four micro-ondes, 2 plaques, 2 réfrigérateurs-congélateurs, mijoteuse, friteuse à air, grille-pain, cafetière et bouilloire.",
+      "La cuisine ouverte est petite mais bien équipée, avec de nombreux ustensiles de cuisine et de la vaisselle en quantité suffisante. Elle dispose d’un four à micro-ondes, de 2 plaques de cuisson à induction, de 2 réfrigérateurs-congélateurs (dont un situé dans le salon), d’une mijoteuse, d’une friteuse sans huile, d’un grille-pain, d’une machine à café et d’une bouilloire.",
   },
   {
     name: "Double bedroom",
