@@ -147,8 +147,9 @@ const rooms = [
     nameFr: "Chambre double",
     size: "8.9 m²",
     img: master,
-    text: "Double bed and built-in wardrobes, with ensuite shower room.",
-    textFr: "Lit double et placards intégrés, à côté de la salle de douche.",
+    text: "The double bedroom has a comfortable double bed, plentiful storage and access to a balcony with mountain views.  A cot can be made available on request.  The room has a private en-suite shower room.",
+    textFr:
+      "La chambre double est équipée d’un lit double confortable, de nombreux espaces de rangement et donne accès à un balcon offrant une vue sur les montagnes. Un lit bébé peut être mis à disposition sur demande. La chambre dispose d’une salle de douche privative attenante.",
   },
   {
     name: "Bunk room",
