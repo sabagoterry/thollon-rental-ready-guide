@@ -39,8 +39,8 @@ const quickFacts = [
   ["No pets", "Animaux non admis"],
   ["No smoking, including balconies", "Non-fumeur, balcons compris"],
   [
-    "Please minimize noise in the shared areas from 11:00 PM to 7:00 AM.",
-    "Veuillez limiter le bruit dans les espaces communs entre 23 h 00 et 7 h 00.",
+    "Please respect quiet times between 23:00 and 07:00 and minimise noise in the shared areas at all times.",
+    "Veuillez respecter le calme entre 23 h 00 et 07 h 00 et limiter autant que possible le bruit dans les espaces communs, à tout moment.",
   ],
   [`Accessibility: ${houseRules.accessibilityShort}`, `Accessibilité : ${houseRules.accessibilityShortFr}`],
 ] as const;
@@ -72,10 +72,7 @@ export function SiteFooter() {
           <Link to="/gallery" className="underline-offset-4 transition hover:text-white hover:underline">
             {tr("Photo gallery", "Galerie photos")}
           </Link>
-          <Link
-            to="/key-info"
-            className="underline-offset-4 transition hover:text-primary-foreground hover:underline"
-          >
+          <Link to="/key-info" className="underline-offset-4 transition hover:text-primary-foreground hover:underline">
             {tr("Key info", "Informations clés")}
           </Link>
           <Link to="/location" className="underline-offset-4 transition hover:text-white hover:underline">
