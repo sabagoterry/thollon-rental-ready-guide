@@ -112,7 +112,7 @@
   --sidebar-accent-foreground: #24484D;
   --sidebar-border: #C7DCDD;
   --sidebar-ring: #32666D;
-  --overlay: linear-gradient(165deg, color-mix(in oklab, var(--foreground) 15%, transparent) 0%, color-mix(in oklab, var(--foreground) 45%, transparent) 55%, color-mix(in oklab, var(--foreground) 85%, transparent) 100%);
+  --overlay: linear-gradient(165deg, color-mix(in oklab, var(--foreground) 5%, transparent) 0%, color-mix(in oklab, var(--foreground) 20%, transparent) 55%, color-mix(in oklab, var(--foreground) 45%, transparent) 100%);
 }
 
 .dark {

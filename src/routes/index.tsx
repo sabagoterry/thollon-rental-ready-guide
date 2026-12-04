@@ -372,7 +372,8 @@ function TownBento({ title, names, spans }: { title: string; names: string[]; sp
                   src={img}
                   alt={town.name}
                   loading="lazy"
-                  className="absolute inset-0 h-full w-full object-cover opacity-65 transition-transform duration-500 ease-out group-hover:scale-105"
+                  decoding="async"
+                  className="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-500 ease-out group-hover:scale-105"
                 />
               )}
               <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent"></div>
@@ -460,7 +461,8 @@ function Gallery() {
                 <img
                   src={typeof Icon === "string" ? Icon : "/images/placeholder-activity.jpg"}
                   alt={tr(en, fr)}
-                  className="absolute inset-0 h-full w-full object-cover opacity-65 transition-transform duration-500 ease-out group-hover:scale-105"
+                  decoding="async"
+                  className="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-500 ease-out group-hover:scale-105"
                 />
 
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent"></div>
@@ -511,17 +513,17 @@ function Index() {
           loop
           playsInline
           aria-hidden="true"
-          className="absolute inset-0 h-full w-full object-cover"
+          className="absolute inset-0 h-full w-full object-cover object-center"
         />
         <div className="bg-overlay absolute inset-0" />
         <div className="relative mx-auto w-full max-w-6xl px-6 pb-20 text-primary-foreground">
-          <p className="mb-4 text-sm font-semibold uppercase tracking-[0.3em] text-sunshine">
+          <p className="mb-4 text-sm font-semibold uppercase tracking-[0.3em] text-sunshine drop-shadow-md">
             Thollon-les-Memises · Haute-Savoie
           </p>
-          <h1 className="max-w-3xl text-5xl leading-tight md:text-7xl">
+          <h1 className="max-w-3xl text-5xl leading-tight drop-shadow-md md:text-7xl">
             {tr("Les Cyclamens, your home above Lake Geneva", "Les Cyclamens, votre chez-vous au-dessus du Léman")}
           </h1>
-          <p className="mt-6 max-w-xl text-lg opacity-90">
+          <p className="mt-6 max-w-xl text-lg opacity-90 drop-shadow-md">
             {tr(
               "A charming two bedroom, two bathroom apartment close to the cable car, restaurants and all village amenities — open for stays all year round.",
               "Un charmant appartement près de la télécabine, des restaurants et de tous les commerces du village — ouvert toute l’année.",
@@ -539,7 +541,8 @@ function Index() {
           src={building}
           alt={tr("Les Cyclamens apartment building", "La résidence Les Cyclamens")}
           loading="lazy"
-          className="absolute inset-0 h-full w-full object-cover"
+          decoding="async"
+          className="absolute inset-0 h-full w-full object-cover object-center"
         />
         <div className="bg-overlay absolute inset-0" />
         <div className="relative mx-auto flex w-full max-w-full flex-col justify-between px-8 pt-24 pb-6 text-primary-foreground">
@@ -548,11 +551,11 @@ function Index() {
             <div className="max-w-xl">
               <div className="flex items-center gap-4 md:gap-5">
                 <LogoMark />
-                <p className="text-sm font-semibold uppercase tracking-[0.35em] text-sunshine">
+                <p className="text-sm font-semibold uppercase tracking-[0.35em] text-sunshine drop-shadow-md">
                   {tr("The apartment", "L’appartement")}
                 </p>
               </div>
-              <h2 className="mt-4 text-4xl md:text-5xl">{tr("Overview", "aperçu")}</h2>
+              <h2 className="mt-4 text-4xl drop-shadow-md md:text-5xl">{tr("Overview", "aperçu")}</h2>
               <div className="mt-5 flex flex-wrap items-center gap-5 text-sm font-semibold">
                 <span className="inline-flex items-center gap-2">
                   <Heart className="size-5" aria-hidden="true" />
@@ -568,7 +571,7 @@ function Index() {
                 </span>
               </div>
               <div className="mt-4 h-1.5 w-40 rounded-full bg-sunshine" />
-              <p className="mt-6 text-lg leading-relaxed opacity-95">
+              <p className="mt-6 text-lg leading-relaxed opacity-95 drop-shadow-md">
                 {tr(
                   "On the second floor of Les Cyclamens building, the apartment is furnished to a high standard and is a cosy base for ski days in winter and hiking, paragliding and lake trips in summer.",
                   "Situé au deuxième étage de l’immeuble Les Cyclamens, cet appartement bénéficie d’un aménagement de grande qualité ; il constitue un pied-à-terre chaleureux pour vos journées de ski en hiver, ainsi que pour la randonnée, le parapente et les excursions au bord du lac en été.",
@@ -579,7 +582,7 @@ function Index() {
 
             {/* Right Column */}
             <div className="max-w-lg lg:ml-auto lg:mt-20">
-              <p className="text-lg leading-relaxed opacity-95">
+              <p className="text-lg leading-relaxed opacity-95 drop-shadow-md">
                 <strong className="font-bold">A message from the hosts, Lesley, Terry and Family. </strong>
                 {tr(
                   "We bought this apartment as an Alpine base for our growing family and have enjoyed wonderful ski holidays on the slopes and summer holidays walking and on the lake with our children. The resort is extremely family friendly and we particularly like having two bathrooms in the apartment which makes getting ready as a group much easier! Thank you for looking at our listing and we hope to welcome you to our mountain apartment soon!",
@@ -667,16 +670,17 @@ function Index() {
                 src={r.img}
                 alt={fr ? r.nameFr : r.name}
                 loading="lazy"
-                className="absolute inset-0 h-full w-full object-cover"
+                decoding="async"
+                className="absolute inset-0 h-full w-full object-cover object-center"
               />
               <div className="bg-overlay absolute inset-0" />
               <div
                 className={`relative mx-auto flex w-full max-w-6xl px-6 py-20 text-primary-foreground ${index % 2 ? "md:justify-end" : ""}`}
               >
                 <div className={`max-w-xl ${r.name === "Kitchen" ? "translate-y-12" : ""}`}>
-                  <h3 className="text-3xl md:text-5xl">{fr ? r.nameFr : r.name}</h3>
+                  <h3 className="text-3xl drop-shadow-md md:text-5xl">{fr ? r.nameFr : r.name}</h3>
                   <div className="mt-4 h-1.5 w-32 rounded-full bg-sunshine" />
-                  <p className="mt-5 text-lg leading-relaxed opacity-95">{fr ? r.textFr : r.text}</p>
+                  <p className="mt-5 text-lg leading-relaxed opacity-95 drop-shadow-md">{fr ? r.textFr : r.text}</p>
                   <GalleryLink className="mt-6" />
                 </div>
               </div>
