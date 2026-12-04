@@ -167,8 +167,9 @@ const rooms = [
     size: "2.75 m²",
     img: shower,
     tall: true,
-    text: "Walk-in shower, washbasin, toilet and lit mirror.",
-    textFr: "Douche à l’italienne, lavabo, WC et miroir éclairé.",
+    text: "This spacious room is ideal!  No need to queue to wash & get ready - just retreat to your own private space.  There is a large shower cubicle, toilet, led lit mirror with de-mist function and a full size washbasin.",
+    textFr:
+      "Cette chambre spacieuse est idéale ! Plus besoin de faire la queue pour se laver ou se préparer : il vous suffit de vous retirer dans votre espace privé. Vous y trouverez une grande cabine de douche, des toilettes, un miroir éclairé par LED doté d’une fonction antibuée, ainsi qu’un lavabo de taille standard.",
   },
   {
     name: "Full-size bathroom",
