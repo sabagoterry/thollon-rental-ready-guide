@@ -19,10 +19,8 @@ export const houseRules = {
   accessibility: " The apartment is accessed by stairs.  There is no lift currently.",
   accessibilityFr: "L'appartement est accessible par des escaliers. Il n'y a pas d'ascenseur pour le moment.",
   /** Short display form for the footer rules row. */
-  accessibilityShort:
-    "The apartment is accessed via 3 flights of stairs from the front door. Currently there isn't a lift.",
-  accessibilityShortFr:
-    "On accède à l’appartement en montant trois volées d’escaliers depuis la porte d’entrée. Il n’y a pas d’ascenseur pour le moment.",
+  accessibilityShort: "The apartment is accessed by stairs.  There is no lift currently.",
+  accessibilityShortFr: "L'appartement est accessible par des escaliers. Il n'y a pas d'ascenseur pour le moment.",
 } as const;
 
 export const apartmentAmenities = {
