@@ -372,10 +372,10 @@ function TownBento({ title, names, spans }: { title: string; names: string[]; sp
                   src={img}
                   alt={town.name}
                   loading="lazy"
-                  className="absolute inset-0 h-full w-full object-cover opacity-95 transition-transform duration-500 ease-out group-hover:scale-105"
+                  className="absolute inset-0 h-full w-full object-cover opacity-65 transition-transform duration-500 ease-out group-hover:scale-105"
                 />
               )}
-              <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent"></div>
+              <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent"></div>
               <div className="absolute bottom-0 left-0 p-6 w-full flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3 z-10">
                 <h3 className="text-xl font-black tracking-wide text-white uppercase drop-shadow-sm">{town.name}</h3>
                 <div className="flex flex-wrap gap-1.5 self-start sm:self-end">
