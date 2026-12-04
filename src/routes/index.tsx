@@ -686,6 +686,29 @@ function Index() {
         <div className="mx-auto grid max-w-6xl gap-8 px-6 py-8 md:grid-cols-2 md:items-center">
           <div>
             <SectionHeading>{tr("Floor plan", "Plan")}</SectionHeading>
+
+            {/* Mobile & tablet: show 3D floor plan immediately below the heading */}
+            <figure className="mt-5 md:hidden">
+              <div className="relative mx-auto aspect-[3/4] w-full max-w-[480px]">
+                <img
+                  src={floorplan3d}
+                  alt={tr(
+                    "3D illustration of the apartment floor plan with two balconies",
+                    "Illustration 3D du plan de l’appartement avec deux balcons",
+                  )}
+                  loading="lazy"
+                  className="h-full w-full object-contain"
+                />
+                <FloorplanCompass />
+              </div>
+              <figcaption className="mt-3 text-center text-sm text-muted-foreground">
+                {tr(
+                  "Illustrative 3D view — not a measured architectural drawing.",
+                  "Vue 3D illustrative — ce n’est pas un plan architectural coté.",
+                )}
+              </figcaption>
+            </figure>
+
             <p className="mt-5 text-lg text-muted-foreground">{tr("Two balconies.", "Deux balcons.")}</p>
             <ul className="mt-4 space-y-2 text-muted-foreground">
               {balconies.map((b) => (
@@ -707,7 +730,9 @@ function Index() {
               ))}
             </ul>
           </div>
-          <figure>
+
+          {/* Desktop (md and up): keep 3D floor plan in the right column */}
+          <figure className="hidden md:block">
             <div className="relative mx-auto aspect-[3/4] w-full max-w-[480px]">
               <img
                 src={floorplan3d}
@@ -729,7 +754,6 @@ function Index() {
           </figure>
         </div>
       </section>
-
       <Gallery />
 
       <section className="mx-auto w-full max-w-[1440px] px-6 py-6">
