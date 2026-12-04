@@ -157,9 +157,9 @@ const rooms = [
     size: "5.6 m²",
     img: bunks,
     tall: true,
-    text: "Cosy wood-panelled room with full-size bunk beds, each with privacy curtain — kids love it.",
+    text: "An alpine retreat with wood pannelling and bunk beds.  Each bed is full size (90x190) and the steps are robust enough for an older child.  Each bunk has its own privacy curtain, individual light and gadget charging point - kids love it.  The room has rail hanging and a full size chest of drawers for all your storage needs.",
     textFr:
-      "Chambre chaleureuse lambrissée, équipée de lits superposés de taille standard, chacun doté d’un rideau occultant — les enfants adorent.",
+      "Un refuge alpin doté de lambris en bois et de lits superposés. Chaque couchage est de taille standard (90x190 cm) et l'escalier est suffisamment robuste pour convenir à un enfant plus grand. Chaque lit dispose de son propre rideau d'intimité, d'un éclairage individuel et d'une prise pour recharger des appareils électroniques – les enfants adorent ! La chambre est également équipée d'une penderie et d'une grande commode pour répondre à tous vos besoins de rangement.",
   },
   {
     name: "Shower ensuite",
