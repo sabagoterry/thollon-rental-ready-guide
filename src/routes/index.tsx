@@ -129,9 +129,9 @@ const rooms = [
     nameFr: "Séjour et salle à manger",
     size: "10.9 m²",
     img: living,
-    text: "A open wood panneled room with a big picture window onto the balcony, dining table for four, armchairs, Smart TV and a sofa bed.",
+    text: "A cosy wood panneled room with a big picture window onto the balcony.  There is a large comfortable sofa which converts to a sofa bed, two armchairs and a table that comfortably seats 4 with interior dining chairs (there are an additional 4 all weather chairs on the balcony that may be used inside if required).  A highchair is available on request.",
     textFr:
-      "Une pièce ouverte lambrissée de bois, dotée d’une grande baie vitrée donnant sur le balcon, d’une table à manger pour quatre personnes, de fauteuils, d’une télévision connectée et d’un canapé-lit.",
+      "Une pièce chaleureuse, lambrissée de bois, dotée d’une grande baie vitrée ouvrant sur le balcon. Elle comprend un grand canapé confortable convertible en lit, deux fauteuils, ainsi qu’une table pouvant accueillir aisément 4 personnes (des chaises d’intérieur sont fournies ; 4 chaises supplémentaires, adaptées à un usage extérieur, sont également disponibles sur le balcon et peuvent être rentrées à l’intérieur si nécessaire). Une chaise haute est disponible sur demande.",
   },
   {
     name: "Kitchen",
