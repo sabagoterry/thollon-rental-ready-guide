@@ -177,8 +177,9 @@ const rooms = [
     size: "",
     img: bath,
     tall: true,
-    text: "Full size Bathtub with shower, washbasin and toilet.",
-    textFr: "Baignoire de taille standard avec douche, lavabo et wc.",
+    text: "After a long day on the slopes, unwind in the full size bath.  For convenience there is also a shower over the bath, a toilet, an led lit mirror with de-mist function and a full size wash basin.",
+    textFr:
+      "Après une longue journée sur les pistes, détendez-vous dans une baignoire de taille standard. Pour plus de commodité, vous trouverez également une douche au-dessus de la baignoire, des toilettes, un miroir éclairé par LED doté d’une fonction antibuée, ainsi qu’un lavabo de taille standard.",
   },
 ];
 
