@@ -91,7 +91,8 @@ import { useLang } from "@/lib/i18n";
 //Apartment inside Images
 import exterior from "@/assets/photos/exterior.jpg";
 import living from "@/assets/photos/living.jpg";
-// import building from "@/assets/photos/cyclamens-building.png";
+// import building from "@/assets/photos//kitchen.jpg";
+import building from "@/assets/photos/cyclamens-building.png";
 import master from "@/assets/photos/master.jpg";
 import bunks from "@/assets/photos/BunkRoom.jpg";
 import kitchen from "@/assets/photos/kitchen.jpg";
