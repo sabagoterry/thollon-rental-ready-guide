@@ -1,4 +1,7 @@
 import { MapPin, Navigation } from 'lucide-react';
+import { useQuery } from '@tanstack/react-query';
+import { useServerFn } from '@tanstack/react-start';
+import { getMapsEmbedKey } from '@/lib/maps.functions';
 import { Button } from '@/components/ui/button';
 import { SectionHeading } from '@/components/section-heading';
 import { useLang } from '@/lib/i18n';
@@ -6,7 +9,9 @@ import { apartmentLocation, apartmentMapQuery, apartmentDirectionsUrl } from '@/
 
 export function FindUs() {
   const { lang, tr } = useLang();
-  const key = import.meta.env['VITE_LOVABLE_CONNECTOR_GOOGLE_MAPS_BROWSER_KEY'];
+  const fetchKey = useServerFn(getMapsEmbedKey);
+  const { data } = useQuery({ queryKey: ['maps-embed-key'], queryFn: () => fetchKey(), staleTime: Infinity });
+  const key = data?.key;
   const params = new URLSearchParams({ key: key ?? '', q: apartmentMapQuery, zoom: '15', language: lang });
   return (
     <section aria-label={tr('Find us', 'Nous trouver')} className="band-ice">

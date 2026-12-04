@@ -31,7 +31,7 @@
 - Display Airbnb reviews and recognition from a dated browser-safe source snapshot; never round a rating up to five stars or fabricate testimonials.
 - Use a shared gallery icon link on home photo sections so accessible labels and destinations stay consistent.
 - Keep the home photo slideshow in a focused browser-safe component with its own cleaned-up timer so navigation and manual browsing never leave orphaned playback timers.
-- Use one shared FindUs component and browser-safe coordinate module for map embeds and directions; only the managed public browser key enters map URLs, never server credentials.
+- Use one shared FindUs component and browser-safe coordinate module for map embeds and directions; the embed key comes from the GOOGLE_API_KEY secret via a no-input server function (it is visible in the iframe URL, so it must be domain-restricted in Google Cloud).
 - Keep Getting here as a separate bilingual public route with official transport links; never reuse another property's directions, travel distances or credentials from reference HTML.
 - Share owner-confirmed washing facilities between page facts and guest knowledge to prevent contradictory bathroom descriptions.
 - Keep owner-confirmed amenities and sleeping capacity in the browser-safe apartment module so guest answers use the same maintained facts.
