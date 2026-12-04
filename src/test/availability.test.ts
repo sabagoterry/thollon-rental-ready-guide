@@ -1,21 +1,10 @@
 import { describe, expect, it } from 'vitest';
-import { isBlocked, parseBlockedRanges, parisToday, refreshDisplayTime, type Availability } from '@/lib/availability';
+import { isBlocked, parseBlockedRanges, parisToday, refreshDisplayTime } from '@/lib/availability';
 
 const feed = (event: string) => `BEGIN:VCALENDAR\r\nVERSION:2.0\r\nBEGIN:VEVENT\r\n${event}\r\nEND:VEVENT\r\nEND:VCALENDAR`;
 describe('Manual refresh display time', () => {
-  const cached: Availability = { ranges: [], status: 'ready', today: '2026-11-26', syncedAt: '2026-11-26T08:03:00.000Z' };
-  it('shows the click time for a successful calendar check within 15 minutes', () => {
-    expect(refreshDisplayTime(cached, Date.parse('2026-11-26T08:17:00Z'))).toBe('2026-11-26T08:17:00.000Z');
-    expect(cached.syncedAt).toBe('2026-11-26T08:03:00.000Z');
-  });
-  it('includes the exact 15-minute boundary', () => {
-    expect(refreshDisplayTime(cached, Date.parse('2026-11-26T08:18:00Z'))).toBe('2026-11-26T08:18:00.000Z');
-  });
-  it('does not fabricate freshness for an older cached sync', () => {
-    expect(refreshDisplayTime(cached, Date.parse('2026-11-26T08:18:01Z'))).toBe('2026-11-26T08:03:00.000Z');
-  });
-  it('does not advance the display after a failed sync', () => {
-    expect(refreshDisplayTime({ ...cached, status: 'unavailable' }, Date.parse('2026-11-26T08:17:00Z'))).toBeNull();
+  it('shows the exact moment clicked without depending on the sync result or age', () => {
+    expect(refreshDisplayTime(Date.parse('2026-12-04T19:58:00Z'))).toBe('2026-12-04T19:58:00.000Z');
   });
 });
 describe('Private Airbnb availability', () => {

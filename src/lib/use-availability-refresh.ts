@@ -9,20 +9,21 @@ export function useAvailabilityRefresh() {
   const { data, isFetching } = useSuspenseQuery(availabilityQuery);
   const [refreshedDisplayAt, setRefreshedDisplayAt] = useState<string | null>(null);
   const refresh = useMutation({
+    onMutate: (clickedAt: number) => {
+      setRefreshedDisplayAt(refreshDisplayTime(clickedAt));
+    },
     mutationFn: async (_clickedAt: number) => {
       await queryClient.cancelQueries({ queryKey: availabilityQuery.queryKey });
       return refreshAvailability();
     },
-    onSuccess: (updated, clickedAt) => {
+    onSuccess: (updated) => {
       queryClient.setQueryData(availabilityQuery.queryKey, updated);
-      const displayTime = refreshDisplayTime(updated, clickedAt);
-      if (displayTime) setRefreshedDisplayAt(displayTime);
     },
   });
   return {
     data,
     refresh,
     refreshing: isFetching || refresh.isPending,
-    displaySyncedAt: data.status === 'ready' ? refreshedDisplayAt ?? data.syncedAt : data.syncedAt,
+    displaySyncedAt: refreshedDisplayAt ?? data.syncedAt,
   };
 }
