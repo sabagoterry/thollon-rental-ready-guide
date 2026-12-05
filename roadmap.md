@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] Use the supplied mobile building photo below 768px and the wide building photo on tablets/desktops; restored the missing wide file, verified photo selection at 390/768/1440px and confirmed the build passes.
+
 - [x] Add the same Refresh behavior, timestamp and failure listing link to the shared Book/Direct Booking calendar.
 
 - [x] Add an Airbnb listing button on refresh failure and a presentation-only click timestamp for successful checks within 15 minutes; preserve actual cached sync timestamps.

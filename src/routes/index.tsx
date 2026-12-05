@@ -91,8 +91,8 @@ import { useLang } from "@/lib/i18n";
 //Apartment inside Images
 import exterior from "@/assets/photos/exterior.jpg";
 import living from "@/assets/photos/living.jpg";
-// import building from "@/assets/photos//kitchen.jpg";
 import building from "@/assets/photos/cyclamens-building.png";
+import buildingMobile from "@/assets/photos/cyclamens-building-Mobile.png";
 import master from "@/assets/photos/master.jpg";
 import bunks from "@/assets/photos/BunkRoom.jpg";
 import kitchen from "@/assets/photos/kitchen.jpg";
@@ -538,13 +538,16 @@ function Index() {
       </section>
 
       <section className="relative flex min-h-[70vh] overflow-hidden">
-        <img
-          src={building}
-          alt={tr("Les Cyclamens apartment building", "La résidence Les Cyclamens")}
-          loading="lazy"
-          decoding="async"
-          className="absolute inset-0 h-full w-full object-cover object-center"
-        />
+        <picture className="absolute inset-0 h-full w-full">
+          <source media="(max-width: 767px)" srcSet={buildingMobile} />
+          <img
+            src={building}
+            alt={tr("Les Cyclamens apartment building", "La résidence Les Cyclamens")}
+            loading="lazy"
+            decoding="async"
+            className="h-full w-full object-cover object-center"
+          />
+        </picture>
         <div className="bg-overlay absolute inset-0" />
         <div className="relative mx-auto flex w-full max-w-full flex-col justify-between px-8 pt-24 pb-6 text-primary-foreground">
           <div className="grid grid-cols-1 items-start gap-12 lg:grid-cols-2 lg:gap-16">
