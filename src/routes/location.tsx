@@ -81,8 +81,14 @@ const shots: Shot[] = [
   {
     src: Frozen,
     alt: { en: "Frozen Heights Blue Water", fr: "Eaux bleues des hauteurs glacées" },
-    caption: { en: "Frozen Heights Blue Wate", fr: "Eaux bleues des hauteurs glacées" },
-    season: "summer",
+    caption: { en: "Frozen Heights Blue Water", fr: "Eaux bleues des hauteurs glacées" },
+    season: "winter",
+  },
+  {
+    src: Why,
+    alt: { en: "Why You Came", fr: "Pourquoi vous êtes venu" },
+    caption: { en: "Why You Came", fr: "Pourquoi vous êtes venu" },
+    season: "winter",
   },
   {
     src: exterior,
