@@ -194,12 +194,6 @@ const shots: Shot[] = [
     caption: { en: "High-altitude panorama of Lac Léman", fr: "Panorama d'altitude sur le lac Léman" },
     season: "summer",
   },
-  {
-    src: balconyForest,
-    alt: { en: "Trees and a paraglider seen from the balcony", fr: "Cimes des arbres et parapente vus du balcon" },
-    caption: { en: "Summer treetops & paragliders from the balcony", fr: "Cimes d'été et parapentes depuis le balcon" },
-    season: "summer",
-  },
 
   {
     src: lakeWater,
