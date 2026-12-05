@@ -409,6 +409,8 @@ const skiGridSpans = [
   "md:col-span-3", // 6. 50% split (right)
 ];
 
+<AvailabilityCalendar />;
+
 function Gallery() {
   const { tr } = useLang();
   return (
@@ -763,8 +765,7 @@ function Index() {
         </div>
       </section>
       <Gallery />
-      //***************************
-      <AvailabilityCalendar />
+
       <section className="mx-auto w-full max-w-[1440px] px-6 py-6">
         <div className="mx-auto max-w-6xl rounded-2xl border border-gray-100 bg-white p-8 shadow-sm sm:p-12">
           {/* Header Section */}
