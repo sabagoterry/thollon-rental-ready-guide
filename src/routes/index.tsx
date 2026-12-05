@@ -288,7 +288,7 @@ function Index() {
               <div className="flex items-center gap-4 md:gap-5">
                 <LogoMark />
                 <p className="text-sm font-semibold uppercase tracking-[0.35em] text-sunshine drop-shadow-md">
-                  {tr("The apartment", "L’appartement")}
+                  {tr("The Apartment", "L’appartement")}
                 </p>
               </div>
               <h2 className="mt-4 text-4xl drop-shadow-md md:text-5xl">{tr("Overview", "aperçu")}</h2>
