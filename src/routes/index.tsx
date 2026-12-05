@@ -395,32 +395,39 @@ function Index() {
             ))}
           </div>
         </div>
-        <div>
-          {rooms.map((r, index) => (
-            <article
-              key={r.name}
-              className={`relative flex items-center overflow-hidden ${"tall" in r && r.tall ? "min-h-[92vh]" : "min-h-[60vh]"}`}
-            >
-              <img
-                src={r.img}
-                alt={fr ? r.nameFr : r.name}
-                loading="lazy"
-                decoding="async"
-                className="absolute inset-0 h-full w-full object-cover object-center"
-              />
-              <div className="bg-overlay absolute inset-0" />
-              <div
-                className={`relative mx-auto flex w-full max-w-6xl px-6 py-20 text-primary-foreground ${index % 2 ? "md:justify-end" : ""}`}
-              >
-                <div className={`max-w-xl ${r.name === "Kitchen" ? "translate-y-12" : ""}`}>
-                  <h3 className="text-3xl drop-shadow-md md:text-5xl">{fr ? r.nameFr : r.name}</h3>
+        <div className="mx-auto max-w-6xl space-y-16 px-6 pb-16 pt-4">
+          {rooms.map((r, index) => {
+            const imageOnRight = index % 2 === 1;
+
+            return (
+              <article key={r.name} className="grid grid-cols-1 items-center gap-8 md:grid-cols-2 md:gap-12">
+                {/* Photo Column */}
+                <div className={`overflow-hidden rounded-2xl shadow-md ${imageOnRight ? "md:order-2" : "md:order-1"}`}>
+                  <img
+                    src={r.img}
+                    alt={fr ? r.nameFr : r.name}
+                    loading="lazy"
+                    decoding="async"
+                    className={`w-full object-cover object-center ${
+                      "tall" in r && r.tall ? "h-80 md:h-[28rem]" : "h-72 md:h-96"
+                    }`}
+                  />
+                </div>
+
+                {/* Text Column */}
+                <div
+                  className={`rounded-2xl border border-border bg-card p-6 text-foreground shadow-sm md:p-8 ${
+                    imageOnRight ? "md:order-1" : "md:order-2"
+                  }`}
+                >
+                  <h3 className="text-3xl md:text-4xl">{fr ? r.nameFr : r.name}</h3>
                   <div className="mt-4 h-1.5 w-32 rounded-full bg-sunshine" />
-                  <p className="mt-5 text-lg leading-relaxed opacity-95 drop-shadow-md">{fr ? r.textFr : r.text}</p>
+                  <p className="mt-5 text-lg leading-relaxed text-muted-foreground">{fr ? r.textFr : r.text}</p>
                   <GalleryLink className="mt-6" />
                 </div>
-              </div>
-            </article>
-          ))}
+              </article>
+            );
+          })}
         </div>
       </section>
       <section className="band-soft">
