@@ -752,7 +752,7 @@ function Index() {
                   "Illustration 3D du plan de l’appartement avec deux balcons",
                 )}
                 loading="lazy"
-                className="className="h-full w-full object-contain mix-blend-multiply""
+                className="h-full w-full object-contain mix-blend-multiply"
               />
               <FloorplanCompass />
             </div>
