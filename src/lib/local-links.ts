@@ -89,7 +89,7 @@ export const liveLinks = [
     name: "Télécabine news",
     detail: "Lift opening, offers and updates on the Télécabine Thollon Facebook page",
     detailFr: "Ouverture, offres et actualités sur la page Facebook de la Télécabine Thollon",
-    url: "https://www.facebook.com/profile.php?id=100069952870413",
+    url: "https://www.facebook.com/people/T%C3%A9l%C3%A9cabine-Thollon/100069952870413/",
     kind: "news",
   },
   {
