@@ -270,9 +270,11 @@ const photoGroups = [
       widePiste,
       meadowCliffs,
       valleyRidge,
+      Why,
+      Frozen,
     ],
   },
-  { title: "Views at the lake", titleFr: "Vues au bord du lac", sources: [lakeBeach, lakeWater] },
+  { title: "Views at the lake", titleFr: "Vues au bord du lac", sources: [lakeBeach, lakeWater, Paddle] },
   {
     title: "The surroundings",
     titleFr: "Les environs",
@@ -291,7 +293,7 @@ const photoGroups = [
   {
     title: "Views from the balconies",
     titleFr: "Vues depuis les balcons",
-    sources: [balconyWinter, balconyDusk, balconyForest, balconyTrees, balconySunset],
+    sources: [balconyWinter, balconyDusk, balconyForest, balconyTrees, balconySunset, Foggy],
   },
 ];
 
