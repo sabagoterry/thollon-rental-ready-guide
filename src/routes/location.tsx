@@ -335,7 +335,10 @@ function LocationPage() {
             Thollon-les-Mémises · Haute-Savoie
           </p>
           <h1 className="max-w-3xl text-5xl leading-tight md:text-6xl">
-            {tr("Everything you can see from Thollon", "Tout ce que l'on peut voir depuis Thollon")}
+            {tr(
+              "Winter snow to summer glow from Thollon",
+              "Des neiges hivernales à la douceur estivale, depuis Thollon",
+            )}
           </h1>
           <p className="mt-6 max-w-xl text-lg opacity-90">
             {tr(
