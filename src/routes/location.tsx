@@ -35,6 +35,10 @@ import balconySunset from "@/assets/photos/balcony-sunset.jpg";
 import winterCliffs from "@/assets/photos/winter-cliffs.jpg";
 import meadowCliffs from "@/assets/photos/meadow-cliffs.jpg";
 import valleyRidge from "@/assets/photos/valley-ridge.jpg";
+import Foggy from "@/assets/photos/ViewFromTheBalconyW1-FoggyMountainTreeLine.jpg";
+import Paddle from "@/assets/photos/ViewFromTheLake1-PadelSteamerTrip.png";
+import Frozen from "@/assets/photos/vViewFromTheMountainW1-FrozenHeights-BlueWater.png";
+import Why from "@/assets/photos/Views from the mountainsW2-WhyYouCame.jpg";
 
 export const Route = createFileRoute("/location")({
   head: () => ({
