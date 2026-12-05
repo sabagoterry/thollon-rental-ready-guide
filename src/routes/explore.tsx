@@ -8,13 +8,16 @@ import { useLang } from "@/lib/i18n";
 import { dayTrips } from "@/lib/local-links";
 
 // --- 1. All Image Imports Consolidated at the Top ---
-import aquaParcImg from "@/assets/photos/AquaParcLand.png";
-import bowlingImg from "@/assets/photos/generic bowling";
-import bunazImg from "@/assets/photos/Bunaz.png";
-import EvianLidoImg from "@/assets/photos/EvianLido.png";
-import cinemaImg from "@/assets/photos/Cinema.png";
 import GolfImg from "@/assets/photos/EvianGolf.png";
+import genericBunazImg from "@/assets/photos/generic Bunaz.png";
+import genericCinemaImg from "@/assets/photos/generic Cinema.png";
+import cinemaImg from "@/assets/photos/Cinema.png";
+import genericBowlingImg from "@/assets/photos/generic bowling.png";
+import genericWaterparkImg from "@/assets/photos/generic waterpark.png";
+import aquaParcPicImg from "@/assets/photos/AquaParcPic.jpg";
+import aquaParcLandImg from "@/assets/photos/AquaParcLand.png";
 
+// Ski
 import avoriazImg from "@/assets/photos/Avoriaz.jpg";
 import grandMassifImg from "@/assets/photos/GrandMassif.png";
 import chatelImg from "@/assets/photos/Chatel.png";
@@ -23,17 +26,12 @@ import bernexImg from "@/assets/photos/Bernex.png";
 import morzineImg from "@/assets/photos/Morzine.png";
 import PortesDuSoleilImg from "@/assets/photos/PortesDuSoleil.png";
 
+// Places
 import evianImg from "@/assets/photos/Evian.png";
 import genevaImg from "@/assets/photos/Geneva.png";
 import montreuxImg from "@/assets/photos/Montreux.jpg";
 import yvoireImg from "@/assets/photos/Yvoire.png";
 import veveyImg from "@/assets/photos/vevey.png";
-
-// Note: If you have these specific images, change these placeholders to their real import paths:
-const genericBowlingImg = bowlingImg;
-const cinemaImg = "/assets/photos/cinema.png";
-const GolfImg = "/assets/photos/golf.png";
-const aquaParcLandImg = aquaParcImg;
 
 // --- 2. Route Definition ---
 export const Route = createFileRoute("/explore")({
