@@ -57,8 +57,6 @@ export const Route = createFileRoute("/location")({
   component: LocationPage,
 });
 
-type Shot = { src: string; alt: string; caption: string; season: "summer" | "winter" };
-
 type LocalizedText = { en: string; fr: string };
 type Shot = {
   src: string;
@@ -366,13 +364,13 @@ function LocationPage() {
                     <div className="aspect-[4/3] overflow-hidden">
                       <img
                         src={s.src}
-                        alt={s.alt}
+                        alt={tr(s.alt.en, s.alt.fr)}
                         loading="lazy"
                         className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
                       />
                     </div>
                     <div className="flex items-center justify-between gap-3 px-4 py-3">
-                      <span className="font-medium">{s.caption}</span>
+                      <span className="font-medium">{tr(s.caption.en, s.caption.fr)}</span>
                       <span className="band-sunset rounded-full px-2.5 py-1 text-xs font-medium uppercase tracking-[0.2em] text-accent-foreground">
                         {s.season === "summer" ? tr("summer", "été") : tr("winter", "hiver")}
                       </span>
@@ -405,9 +403,9 @@ function LocationPage() {
           className="fixed inset-0 z-50 flex items-center justify-center bg-foreground/85 p-6"
           onClick={() => setOpen(null)}
           role="dialog"
-          aria-label={open.caption}
+          aria-label={tr(open.caption.en, open.caption.fr)}
         >
-          <img src={open.src} alt={open.alt} className="max-h-full max-w-full rounded-sm" />
+          <img src={open.src} alt={tr(open.alt.en, open.alt.fr)} className="max-h-full max-w-full rounded-sm" />
         </div>
       )}
 
