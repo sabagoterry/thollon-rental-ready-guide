@@ -70,6 +70,18 @@ const shots: Shot[] = [
     src: Foggy,
     alt: { en: "Foggy Mountain Treeline", fr: "Limite forestière dans la brume" },
     caption: { en: "Foggy Mountain Treeline", fr: "Limite forestière dans la brume" },
+    season: "winter",
+  },
+  {
+    src: Paddle,
+    alt: { en: "Paddle Steamer Trip", fr: "Excursion en bateau à aubes" },
+    caption: { en: "Paddle Steamer Trip", fr: "Excursion en bateau à aubes" },
+    season: "summer",
+  },
+  {
+    src: Frozen,
+    alt: { en: "Frozen Heights Blue Water", fr: "Eaux bleues des hauteurs glacées" },
+    caption: { en: "Frozen Heights Blue Wate", fr: "Eaux bleues des hauteurs glacées" },
     season: "summer",
   },
   {
