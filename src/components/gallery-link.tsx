@@ -5,7 +5,7 @@ import { useLang } from "@/lib/i18n";
 
 export function GalleryLink({ className = "" }: { className?: string }) {
   const { tr } = useLang();
-  const label = tr("Open photo Gallery", "Ouvrir la galerie photos");
+  const label = tr("Open Photo Gallery", "Ouvrir la galerie photos");
   return (
     <Button
       asChild
@@ -14,7 +14,7 @@ export function GalleryLink({ className = "" }: { className?: string }) {
     >
       <Link to="/gallery" aria-label={label} title={label}>
         <Images aria-hidden="true" className="size-5 shrink-0" />
-        <span>{tr("Open photo Gallery", "Ouvrir la galerie photos")}</span>
+        <span>{tr("Open Photo Gallery", "Ouvrir la galerie photos")}</span>
       </Link>
     </Button>
   );
