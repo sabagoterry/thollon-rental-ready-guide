@@ -10,6 +10,8 @@ import { dayTrips } from "@/lib/local-links";
 // --- 1. All Image Imports Consolidated at the Top ---
 import GolfImg from "@/assets/photos/EvianGolf.png";
 import genericBunazImg from "@/assets/photos/generic Bunaz.png";
+import bunazImg from "@/assets/photos/Bunaz.png";
+import EvianLidoImg from "@/assets/photos/EvianLido.png";
 import genericCinemaImg from "@/assets/photos/generic Cinema.png";
 import cinemaImg from "@/assets/photos/Cinema.png";
 import genericBowlingImg from "@/assets/photos/generic bowling.png";
