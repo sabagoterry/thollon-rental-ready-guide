@@ -73,89 +73,99 @@
 }
 
 :root {
-  --gallery-caption: #FFFFFF;
+  --gallery-caption: #ffffff;
   --radius: 0.5rem;
-  --background: #FFFFFF;
-  --foreground: #24484D;
-  --card: #FFFFFF;
-  --card-foreground: #24484D;
-  --popover: #FFFFFF;
-  --popover-foreground: #24484D;
-  --primary: #6FA0A5;
-  --primary-foreground: #FFFFFF;
-  --secondary: #E8F1F2;
-  --secondary-foreground: #24484D;
-  --muted: #F1F6F6;
-  --muted-foreground: #49696D;
-  --accent: #32666D;
-  --accent-foreground: #FFFFFF;
-  --destructive: #32666D;
-  --destructive-foreground: #FFFFFF;
-  --border: #C7DCDD;
-  --input: #A3C3C6;
-  --ring: #32666D;
-  --sunshine: #E8F1F2;
-  --ice: #F1F6F6;
-  --coral: #32666D;
-  --lake: #32666D;
-  --meadow: #6FA0A5;
-  --chart-1: #32666D;
-  --chart-2: #6FA0A5;
-  --chart-3: #A3C3C6;
-  --chart-4: #24484D;
-  --chart-5: #C7DCDD;
-  --sidebar: #FFFFFF;
-  --sidebar-foreground: #24484D;
-  --sidebar-primary: #6FA0A5;
-  --sidebar-primary-foreground: #16363B;
-  --sidebar-accent: #E8F1F2;
-  --sidebar-accent-foreground: #24484D;
-  --sidebar-border: #C7DCDD;
-  --sidebar-ring: #32666D;
-  --overlay: linear-gradient(165deg, color-mix(in oklab, var(--foreground) 5%, transparent) 0%, color-mix(in oklab, var(--foreground) 20%, transparent) 55%, color-mix(in oklab, var(--foreground) 45%, transparent) 100%);
+  --background: #ffffff;
+  --foreground: #24484d;
+  --card: #ffffff;
+  --card-foreground: #24484d;
+  --popover: #ffffff;
+  --popover-foreground: #24484d;
+  --primary: #6fa0a5;
+  --primary-foreground: #ffffff;
+  --secondary: #e8f1f2;
+  --secondary-foreground: #24484d;
+  --muted: #f1f6f6;
+  --muted-foreground: #49696d;
+  --accent: #32666d;
+  --accent-foreground: #ffffff;
+  --destructive: #32666d;
+  --destructive-foreground: #ffffff;
+  --border: #c7dcdd;
+  --input: #a3c3c6;
+  --ring: #32666d;
+  --sunshine: #e8f1f2;
+  --ice: #f1f6f6;
+  --coral: #32666d;
+  --lake: #32666d;
+  --meadow: #6fa0a5;
+  --chart-1: #32666d;
+  --chart-2: #6fa0a5;
+  --chart-3: #a3c3c6;
+  --chart-4: #24484d;
+  --chart-5: #c7dcdd;
+  --sidebar: #ffffff;
+  --sidebar-foreground: #24484d;
+  --sidebar-primary: #6fa0a5;
+  --sidebar-primary-foreground: #16363b;
+  --sidebar-accent: #e8f1f2;
+  --sidebar-accent-foreground: #24484d;
+  --sidebar-border: #c7dcdd;
+  --sidebar-ring: #32666d;
+  --overlay: linear-gradient(
+    165deg,
+    color-mix(in oklab, var(--foreground) 5%, transparent) 0%,
+    color-mix(in oklab, var(--foreground) 20%, transparent) 55%,
+    color-mix(in oklab, var(--foreground) 45%, transparent) 100%
+  );
 }
 
 .dark {
-  --gallery-caption: #FFFFFF;
+  --gallery-caption: #ffffff;
   --radius: 0.5rem;
-  --background: #16363B;
-  --foreground: #FFFFFF;
-  --card: #24484D;
-  --card-foreground: #FFFFFF;
-  --popover: #24484D;
-  --popover-foreground: #FFFFFF;
-  --primary: #6FA0A5;
-  --primary-foreground: #FFFFFF;
-  --secondary: #32666D;
-  --secondary-foreground: #FFFFFF;
-  --muted: #24484D;
-  --muted-foreground: #C7DCDD;
-  --accent: #A3C3C6;
-  --accent-foreground: #16363B;
-  --destructive: #32666D;
-  --destructive-foreground: #FFFFFF;
-  --border: #49696D;
-  --input: #49696D;
-  --ring: #A3C3C6;
-  --sunshine: #E8F1F2;
-  --ice: #F1F6F6;
-  --coral: #32666D;
-  --lake: #32666D;
-  --meadow: #6FA0A5;
-  --chart-1: #32666D;
-  --chart-2: #6FA0A5;
-  --chart-3: #A3C3C6;
-  --chart-4: #24484D;
-  --chart-5: #C7DCDD;
-  --sidebar: #16363B;
-  --sidebar-foreground: #FFFFFF;
-  --sidebar-primary: #6FA0A5;
-  --sidebar-primary-foreground: #16363B;
-  --sidebar-accent: #32666D;
-  --sidebar-accent-foreground: #FFFFFF;
-  --sidebar-border: #49696D;
-  --sidebar-ring: #32666D;
-  --overlay: linear-gradient(165deg, color-mix(in oklab, var(--foreground) 15%, transparent) 0%, color-mix(in oklab, var(--foreground) 45%, transparent) 55%, color-mix(in oklab, var(--foreground) 85%, transparent) 100%);
+  --background: #16363b;
+  --foreground: #ffffff;
+  --card: #24484d;
+  --card-foreground: #ffffff;
+  --popover: #24484d;
+  --popover-foreground: #ffffff;
+  --primary: #6fa0a5;
+  --primary-foreground: #ffffff;
+  --secondary: #32666d;
+  --secondary-foreground: #ffffff;
+  --muted: #24484d;
+  --muted-foreground: #c7dcdd;
+  --accent: #a3c3c6;
+  --accent-foreground: #16363b;
+  --destructive: #32666d;
+  --destructive-foreground: #ffffff;
+  --border: #49696d;
+  --input: #49696d;
+  --ring: #a3c3c6;
+  --sunshine: #e8f1f2;
+  --ice: #f1f6f6;
+  --coral: #32666d;
+  --lake: #32666d;
+  --meadow: #6fa0a5;
+  --chart-1: #32666d;
+  --chart-2: #6fa0a5;
+  --chart-3: #a3c3c6;
+  --chart-4: #24484d;
+  --chart-5: #c7dcdd;
+  --sidebar: #16363b;
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #6fa0a5;
+  --sidebar-primary-foreground: #16363b;
+  --sidebar-accent: #32666d;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #49696d;
+  --sidebar-ring: #32666d;
+  --overlay: linear-gradient(
+    165deg,
+    color-mix(in oklab, var(--foreground) 5%, transparent) 0%,
+    color-mix(in oklab, var(--foreground) 20%, transparent) 55%,
+    color-mix(in oklab, var(--foreground) 45%, transparent) 100%
+  );
 }
 
 @layer base {
@@ -170,18 +180,35 @@
 }
 
 @layer base {
-  h1, h2, h3, h4, h5, h6 { font-family: var(--font-display); font-weight: 600; letter-spacing: 0; }
-  body { font-family: var(--font-sans); }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    letter-spacing: 0;
+  }
+  body {
+    font-family: var(--font-sans);
+  }
 }
 
-.bg-overlay { background: var(--overlay); }
+.bg-overlay {
+  background: var(--overlay);
+}
 
 @utility slideshow-caption {
-  text-shadow: 0 2px 4px var(--foreground), 0 0 18px var(--foreground);
+  text-shadow:
+    0 2px 4px var(--foreground),
+    0 0 18px var(--foreground);
 }
 
 @keyframes bar-flow {
-  to { background-position: 300% 0; }
+  to {
+    background-position: 300% 0;
+  }
 }
 
 /* Teal-and-white colour bands used behind sections. */
@@ -210,7 +237,15 @@
 }
 
 @utility bar-flow {
-  background-image: linear-gradient(90deg, var(--lake), var(--primary), var(--coral), var(--accent), var(--sunshine), var(--lake));
+  background-image: linear-gradient(
+    90deg,
+    var(--lake),
+    var(--primary),
+    var(--coral),
+    var(--accent),
+    var(--sunshine),
+    var(--lake)
+  );
   background-size: 300% 100%;
   animation: bar-flow 16s linear infinite;
 }
@@ -232,24 +267,78 @@
   box-shadow: 0 16px 34px -20px color-mix(in oklab, var(--primary) 45%, transparent);
 }
 
-.availability-calendar .rdp-month { width: 280px; }
+.availability-calendar .rdp-month {
+  width: 280px;
+}
 .home-integrated-header {
   background: linear-gradient(to bottom, color-mix(in oklab, var(--foreground) 85%, transparent), transparent);
 }
-.home-integrated-header nav > a { color: var(--gallery-caption); text-shadow: 0 2px 8px var(--foreground); }
-.home-integrated-header nav > a:hover { color: var(--sunshine); }
-.home-navigation-dock { background: color-mix(in oklab, var(--background) 94%, transparent); backdrop-filter: blur(16px); box-shadow: 0 6px 24px color-mix(in oklab, var(--foreground) 16%, transparent); }
-.home-navigation.is-scrolled nav > a { color: var(--foreground); }
-section[id] { scroll-margin-top: 100px; }
-.rooms-showcase { background: linear-gradient(150deg, var(--background), color-mix(in oklab, var(--ice) 24%, var(--background)), color-mix(in oklab, var(--sunshine) 18%, var(--background))); }
-.language-flag { filter: saturate(1.35); }
-.language-flag svg { transform-origin: left center; animation: flag-wave 3s ease-in-out infinite; }
-.language-flag:nth-child(2) svg { animation-delay: -1.5s; }
-@keyframes flag-wave { 0%, 100% { transform: perspective(180px) rotateY(-12deg) rotate(-2deg); } 50% { transform: perspective(180px) rotateY(12deg) rotate(2deg); } }
-.gallery-lightbox > button { color: var(--gallery-caption); }
-@media (prefers-reduced-motion: reduce) { .language-flag svg { animation: none; } .room-story * { transition: none; } }
-.availability-calendar .rdp-months { gap: 3rem; }
-.availability-calendar .rdp-weekday { color: var(--foreground); font-weight: 600; opacity: 0.8; }
+.home-integrated-header nav > a {
+  color: var(--gallery-caption);
+  text-shadow: 0 2px 8px var(--foreground);
+}
+.home-integrated-header nav > a:hover {
+  color: var(--sunshine);
+}
+.home-navigation-dock {
+  background: color-mix(in oklab, var(--background) 94%, transparent);
+  backdrop-filter: blur(16px);
+  box-shadow: 0 6px 24px color-mix(in oklab, var(--foreground) 16%, transparent);
+}
+.home-navigation.is-scrolled nav > a {
+  color: var(--foreground);
+}
+section[id] {
+  scroll-margin-top: 100px;
+}
+.rooms-showcase {
+  background: linear-gradient(
+    150deg,
+    var(--background),
+    color-mix(in oklab, var(--ice) 24%, var(--background)),
+    color-mix(in oklab, var(--sunshine) 18%, var(--background))
+  );
+}
+.language-flag {
+  filter: saturate(1.35);
+}
+.language-flag svg {
+  transform-origin: left center;
+  animation: flag-wave 3s ease-in-out infinite;
+}
+.language-flag:nth-child(2) svg {
+  animation-delay: -1.5s;
+}
+@keyframes flag-wave {
+  0%,
+  100% {
+    transform: perspective(180px) rotateY(-12deg) rotate(-2deg);
+  }
+  50% {
+    transform: perspective(180px) rotateY(12deg) rotate(2deg);
+  }
+}
+.gallery-lightbox > button {
+  color: var(--gallery-caption);
+}
+@media (prefers-reduced-motion: reduce) {
+  .language-flag svg {
+    animation: none;
+  }
+  .room-story * {
+    transition: none;
+  }
+}
+.availability-calendar .rdp-months {
+  gap: 3rem;
+}
+.availability-calendar .rdp-weekday {
+  color: var(--foreground);
+  font-weight: 600;
+  opacity: 0.8;
+}
 @media (max-width: 767px) {
-  .availability-calendar .rdp-months { gap: 2rem; }
+  .availability-calendar .rdp-months {
+    gap: 2rem;
+  }
 }
