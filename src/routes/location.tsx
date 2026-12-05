@@ -67,6 +67,12 @@ type Shot = {
 
 const shots: Shot[] = [
   {
+    src: Foggy,
+    alt: { en: "Foggy Mountain Treeline", fr: "Limite forestière dans la brume" },
+    caption: { en: "Foggy Mountain Treeline", fr: "Limite forestière dans la brume" },
+    season: "summer",
+  },
+  {
     src: exterior,
     alt: { en: "The Les Cyclamens building", fr: "La résidence Les Cyclamens" },
     caption: { en: "Les Cyclamens apartment building", fr: "La résidence Les Cyclamens" },
