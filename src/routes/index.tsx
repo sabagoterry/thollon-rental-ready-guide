@@ -536,7 +536,6 @@ function Index() {
           </div>
         </div>
       </section>
-
       <section className="relative flex min-h-[70vh] overflow-hidden">
         <picture className="absolute inset-0 h-full w-full">
           <source media="(max-width: 767px)" srcSet={buildingMobile} />
@@ -644,7 +643,6 @@ function Index() {
           </div>
         </div>
       </section>
-
       <section className="rooms-showcase overflow-hidden">
         <div className="mx-auto max-w-6xl px-6 py-12">
           <div className="grid grid-cols-1 items-center gap-4 sm:grid-cols-[minmax(0,1fr)_auto]">
@@ -692,7 +690,6 @@ function Index() {
           ))}
         </div>
       </section>
-
       <section className="band-soft">
         <div className="mx-auto grid max-w-6xl gap-8 px-6 py-8 md:grid-cols-2 md:items-center">
           <div>
@@ -766,7 +763,8 @@ function Index() {
         </div>
       </section>
       <Gallery />
-
+      //***************************
+      <AvailabilityCalendar />
       <section className="mx-auto w-full max-w-[1440px] px-6 py-6">
         <div className="mx-auto max-w-6xl rounded-2xl border border-gray-100 bg-white p-8 shadow-sm sm:p-12">
           {/* Header Section */}
@@ -852,8 +850,6 @@ function Index() {
           </Link>
         </div>
       </section>
-
-      <AvailabilityCalendar />
       <FindUs />
       <GuestChat />
       <SiteFooter />
