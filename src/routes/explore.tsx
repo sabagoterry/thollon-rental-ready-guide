@@ -36,7 +36,7 @@ import winterCliffs from "@/assets/photos/winter-cliffs.jpg";
 import meadowCliffs from "@/assets/photos/meadow-cliffs.jpg";
 import valleyRidge from "@/assets/photos/valley-ridge.jpg";
 
-export const Route = createFileRoute("/location")({
+export const Route = createFileRoute("/explore")({
   head: () => ({
     meta: [
       { title: "Location — Thollon-les-Mémises, above Lake Geneva | Les Cyclamens" },

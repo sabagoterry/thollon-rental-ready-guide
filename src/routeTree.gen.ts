@@ -14,6 +14,7 @@ import { Route as AuthenticatedRouteRouteImport } from './routes/_authenticated/
 import { Route as AuthRouteImport } from './routes/auth'
 import { Route as BookRouteImport } from './routes/book'
 import { Route as DirectBookingRouteImport } from './routes/direct-booking'
+import { Route as ExploreRouteImport } from './routes/explore'
 import { Route as GalleryRouteImport } from './routes/gallery'
 import { Route as GettingHereRouteImport } from './routes/getting-here'
 import { Route as KeyInfoRouteImport } from './routes/key-info'
@@ -44,6 +45,11 @@ const BookRoute = BookRouteImport.update({
 const DirectBookingRoute = DirectBookingRouteImport.update({
   id: '/direct-booking',
   path: '/direct-booking',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ExploreRoute = ExploreRouteImport.update({
+  id: '/explore',
+  path: '/explore',
   getParentRoute: () => rootRouteImport,
 } as any)
 const GalleryRoute = GalleryRouteImport.update({
@@ -88,6 +94,7 @@ export interface FileRoutesByFullPath {
   '/auth': typeof AuthRoute
   '/book': typeof BookRoute
   '/direct-booking': typeof DirectBookingRoute
+  '/explore': typeof ExploreRoute
   '/gallery': typeof GalleryRoute
   '/getting-here': typeof GettingHereRoute
   '/key-info': typeof KeyInfoRoute
@@ -101,6 +108,7 @@ export interface FileRoutesByTo {
   '/auth': typeof AuthRoute
   '/book': typeof BookRoute
   '/direct-booking': typeof DirectBookingRoute
+  '/explore': typeof ExploreRoute
   '/gallery': typeof GalleryRoute
   '/getting-here': typeof GettingHereRoute
   '/key-info': typeof KeyInfoRoute
@@ -116,6 +124,7 @@ export interface FileRoutesById {
   '/auth': typeof AuthRoute
   '/book': typeof BookRoute
   '/direct-booking': typeof DirectBookingRoute
+  '/explore': typeof ExploreRoute
   '/gallery': typeof GalleryRoute
   '/getting-here': typeof GettingHereRoute
   '/key-info': typeof KeyInfoRoute
@@ -131,6 +140,7 @@ export interface FileRouteTypes {
     | '/auth'
     | '/book'
     | '/direct-booking'
+    | '/explore'
     | '/gallery'
     | '/getting-here'
     | '/key-info'
@@ -144,6 +154,7 @@ export interface FileRouteTypes {
     | '/auth'
     | '/book'
     | '/direct-booking'
+    | '/explore'
     | '/gallery'
     | '/getting-here'
     | '/key-info'
@@ -158,6 +169,7 @@ export interface FileRouteTypes {
     | '/auth'
     | '/book'
     | '/direct-booking'
+    | '/explore'
     | '/gallery'
     | '/getting-here'
     | '/key-info'
@@ -173,6 +185,7 @@ export interface RootRouteChildren {
   AuthRoute: typeof AuthRoute
   BookRoute: typeof BookRoute
   DirectBookingRoute: typeof DirectBookingRoute
+  ExploreRoute: typeof ExploreRoute
   GalleryRoute: typeof GalleryRoute
   GettingHereRoute: typeof GettingHereRoute
   KeyInfoRoute: typeof KeyInfoRoute
@@ -216,6 +229,13 @@ declare module '@tanstack/react-router' {
       path: '/direct-booking'
       fullPath: '/direct-booking'
       preLoaderRoute: typeof DirectBookingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/explore': {
+      id: '/explore'
+      path: '/explore'
+      fullPath: '/explore'
+      preLoaderRoute: typeof ExploreRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/gallery': {
@@ -287,6 +307,7 @@ const rootRouteChildren: RootRouteChildren = {
   AuthRoute: AuthRoute,
   BookRoute: BookRoute,
   DirectBookingRoute: DirectBookingRoute,
+  ExploreRoute: ExploreRoute,
   GalleryRoute: GalleryRoute,
   GettingHereRoute: GettingHereRoute,
   KeyInfoRoute: KeyInfoRoute,

@@ -414,25 +414,46 @@ function Gallery() {
   return (
     <section className="mx-auto w-full max-w-[1440px] px-6 py-6">
       {/* Location Link Button Banner */}
-      <Button asChild className="h-auto w-full min-w-0 flex-col items-start gap-3 whitespace-normal p-8 text-left">
-        <Link to="/location">
-          <span className="grid w-full grid-cols-1 items-center gap-6 md:grid-cols-2">
-            <span className="flex min-w-0 flex-col items-start gap-3 text-left">
-              <span className="text-sm uppercase">{tr("Location", "Situation")}</span>
-              <span className="text-3xl md:text-4xl">{tr("Location and views", "Situation et vues")}</span>
-              <span className="flex items-center gap-2">
-                {tr("Take a look", "Jeter un œil")} <ArrowRight className="size-4" />
-              </span>
-            </span>
-            <span className="min-w-0 text-left text-2xl font-normal leading-snug opacity-90 md:text-3xl">
-              {tr(
-                "Uncrowded local slopes with lift passes at a fraction of mega-resort prices — plus Châtel, Morzine, and Avoriaz within 45–50 minutes.",
-                "Des pistes fluides et des forfaits bien plus abordables que dans les grandes stations — avec Châtel, Morzine et Avoriaz à 45–50 minutes.",
-              )}
-            </span>
+      {/* 3-Part Full-Width Location & Explore Banner */}
+      <div className="grid w-full grid-cols-1 items-center gap-6 rounded-xl bg-primary p-8 text-primary-foreground shadow-sm md:grid-cols-12">
+        {/* Left: Location & Views -> /location */}
+        <Link
+          to="/location"
+          className="group flex min-w-0 flex-col items-start gap-2 text-left transition-opacity hover:opacity-90 md:col-span-4"
+        >
+          <span className="text-xs font-semibold uppercase tracking-widest opacity-80">
+            {tr("Location", "Situation")}
+          </span>
+          <span className="text-2xl font-bold md:text-3xl">{tr("Location and views", "Situation et vues")}</span>
+          <span className="mt-1 inline-flex items-center gap-2 text-sm font-medium">
+            {tr("Take a look", "Jeter un œil")}
+            <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" />
           </span>
         </Link>
-      </Button>
+
+        {/* Middle: Descriptive Text */}
+        <p className="min-w-0 text-left text-lg font-normal leading-snug opacity-95 md:col-span-4 md:border-x md:border-primary-foreground/20 md:px-6 md:text-xl">
+          {tr(
+            "Uncrowded local slopes with lift passes at a fraction of mega-resort prices — plus Châtel, Morzine, and Avoriaz within 45–50 minutes.",
+            "Des pistes fluides et des forfaits bien plus abordables que dans les grandes stations — avec Châtel, Morzine et Avoriaz à 45–50 minutes.",
+          )}
+        </p>
+
+        {/* Right: Location Explore -> /explore */}
+        <Link
+          to="/explore"
+          className="group flex min-w-0 flex-col items-start gap-2 text-left transition-opacity hover:opacity-90 md:col-span-4 md:items-end md:text-right"
+        >
+          <span className="text-xs font-semibold uppercase tracking-widest opacity-80">
+            {tr("Explore", "Découvrir")}
+          </span>
+          <span className="text-2xl font-bold md:text-3xl">{tr("Location Explore", "Explorer la région")}</span>
+          <span className="mt-1 inline-flex items-center gap-2 text-sm font-medium">
+            {tr("Take a look", "Jeter un œil")}
+            <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" />
+          </span>
+        </Link>
+      </div>
 
       {/* 1. NEW FULL-WIDTH WHIZZY BENTO ROW */}
       <div className="mt-8 w-full max-w-[1200px] mx-auto">
