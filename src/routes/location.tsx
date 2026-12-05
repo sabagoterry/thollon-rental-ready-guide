@@ -118,12 +118,7 @@ const shots: Shot[] = [
     caption: { en: "Fresh winter snow outside the residence", fr: "Neige fraîche devant la résidence" },
     season: "winter",
   },
-  {
-    src: balconyWinter,
-    alt: { en: "The balcony in the snow", fr: "Le balcon sous la neige" },
-    caption: { en: "Winter morning from the balcony", fr: "Matin d'hiver depuis le balcon" },
-    season: "winter",
-  },
+
   {
     src: balconyDusk,
     alt: { en: "The view from the balcony at dusk", fr: "La vue depuis le balcon au crépuscule" },
@@ -205,12 +200,7 @@ const shots: Shot[] = [
     caption: { en: "Summer treetops & paragliders from the balcony", fr: "Cimes d'été et parapentes depuis le balcon" },
     season: "summer",
   },
-  {
-    src: balconyTrees,
-    alt: { en: "Evening view over the trees from the balcony", fr: "Vue du soir sur les arbres depuis le balcon" },
-    caption: { en: "Evening skies over the forest", fr: "Ciel du soir au-dessus de la forêt" },
-    season: "summer",
-  },
+
   {
     src: lakeWater,
     alt: { en: "Boat on Lake Geneva", fr: "Bateau sur le lac Léman" },
