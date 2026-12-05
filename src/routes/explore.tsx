@@ -51,6 +51,7 @@ export const Route = createFileRoute("/explore")({
 });
 
 // --- 3. Data Structures ---
+
 const OtherActivitiesIcons: Array<{
   icon: string | LucideIcon;
   en: string;
@@ -241,6 +242,8 @@ function ExplorePage() {
       </section>
 
       <section className="mx-auto w-full max-w-[1440px] space-y-12 px-6 pb-16">
+        <TownBento title={tr("Skiing close by", "Ski à proximité")} names={skiingTowns} spans={skiGridSpans} />
+
         <div className="mt-8 w-full max-w-[1200px] mx-auto">
           <h2 className="mb-6 border-b-2 border-[rgba(120,153,158,0.08)] pb-3 text-[14px] font-bold uppercase tracking-[0.18em] text-[#4a6b77]">
             {tr("Other Activities", "Autres Activités")}
@@ -299,7 +302,6 @@ function ExplorePage() {
         </div>
 
         <TownBento title={tr("Days out", "Excursions")} names={dayOutTowns} />
-        <TownBento title={tr("Skiing close by", "Ski à proximité")} names={skiingTowns} spans={skiGridSpans} />
       </section>
 
       <SiteFooter />
