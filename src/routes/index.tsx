@@ -409,8 +409,6 @@ const skiGridSpans = [
   "md:col-span-3", // 6. 50% split (right)
 ];
 
-<AvailabilityCalendar />;
-
 function Gallery() {
   const { tr } = useLang();
   return (
@@ -764,6 +762,9 @@ function Index() {
           </figure>
         </div>
       </section>
+
+      <AvailabilityCalendar />
+
       <Gallery />
 
       <section className="mx-auto w-full max-w-[1440px] px-6 py-6">
