@@ -236,7 +236,7 @@ function ExplorePage() {
         </Link>
         <p className="eyebrow">{tr("Explore Close By", "Explorer les alentours")}</p>
         <h1 className="mt-2 text-4xl font-bold md:text-5xl">
-          {tr("Activities, days out & skiing close by", "Activités, excursions et ski à proximité")}
+          {tr("Skiing close by, Activities & days out", "Ski à proximité, activités et sorties")}
         </h1>
       </section>
 
