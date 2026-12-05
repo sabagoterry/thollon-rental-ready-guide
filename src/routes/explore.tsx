@@ -8,10 +8,12 @@ import { useLang } from "@/lib/i18n";
 import { dayTrips } from "@/lib/local-links";
 
 // --- 1. All Image Imports Consolidated at the Top ---
-import aquaParcImg from "@/assets/photos/Aqua Parc.png";
-import bowlingImg from "@/assets/photos/Bowling.png";
+import aquaParcImg from "@/assets/photos/AquaParcLand.png";
+import bowlingImg from "@/assets/photos/generic bowling";
 import bunazImg from "@/assets/photos/Bunaz.png";
 import EvianLidoImg from "@/assets/photos/EvianLido.png";
+import cinemaImg from "@/assets/photos/Cinema.png";
+import GolfImg from "@/assets/photos/EvianGolf.png";
 
 import avoriazImg from "@/assets/photos/Avoriaz.jpg";
 import grandMassifImg from "@/assets/photos/GrandMassif.png";
@@ -28,10 +30,10 @@ import yvoireImg from "@/assets/photos/Yvoire.png";
 import veveyImg from "@/assets/photos/vevey.png";
 
 // Note: If you have these specific images, change these placeholders to their real import paths:
-const genericBowlingImg = bowlingImg; 
-const cinemaImg = "/assets/photos/cinema.png"; 
-const GolfImg = "/assets/photos/golf.png";      
-const aquaParcLandImg = aquaParcImg; 
+const genericBowlingImg = bowlingImg;
+const cinemaImg = "/assets/photos/cinema.png";
+const GolfImg = "/assets/photos/golf.png";
+const aquaParcLandImg = aquaParcImg;
 
 // --- 2. Route Definition ---
 export const Route = createFileRoute("/explore")({
@@ -40,7 +42,8 @@ export const Route = createFileRoute("/explore")({
       { title: "Explore Close By — Activities, Days Out & Skiing | Les Cyclamens" },
       {
         name: "description",
-        content: "Activities, days out around Lake Geneva, and nearby ski resorts within easy reach of Thollon-les-Mémises.",
+        content:
+          "Activities, days out around Lake Geneva, and nearby ski resorts within easy reach of Thollon-les-Mémises.",
       },
     ],
   }),
