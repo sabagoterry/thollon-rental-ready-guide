@@ -90,8 +90,8 @@ const shots: Shot[] = [
   },
   {
     src: Why,
-    alt: { en: "Why You Came", fr: "Pourquoi vous êtes venu" },
-    caption: { en: "Why You Came", fr: "Pourquoi vous êtes venu" },
+    alt: { en: "Hitting the Slopes", fr: "En piste !" },
+    caption: { en: "Hitting the Slopes", fr: "En piste !" },
     season: "winter",
   },
   {
