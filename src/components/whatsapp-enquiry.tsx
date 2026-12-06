@@ -31,10 +31,40 @@ export function WhatsAppEnquiry() {
   const locked = busy || result?.status === "queued";
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
+
     if (busy || result?.status === "queued" || result?.status === "unknown") return;
     const v = new FormData(event.currentTarget);
-    const get = (k: string) => String(v.get(k) ?? "");
-    const get = (k: string) => String(v.get(k) ?? "");
+
+    const get = (k: string) => String(v.get(k) ?? "").trim();
+    const email = get("email");
+    const phone = get("phone");
+    if (!email && !phone) {
+      setResult({
+        status: "invalid",
+        message: tr(
+          "Please provide either an email or a phone number.",
+          "Veuillez indiquer un e-mail ou un numéro de téléphone.",
+        ),
+      });
+      return;
+    }
+    if (email && !/^[^\s@]+@[^\s@]+\.[a-zA-Z]{2,}$/.test(email)) {
+      setResult({
+        status: "invalid",
+        message: tr("Please enter a valid email address.", "Veuillez saisir une adresse e-mail valide."),
+      });
+      return;
+    }
+    if (phone && (!/^[+\d\s().-]*$/.test(phone) || (phone.match(/\d/g)?.length ?? 0) < 8)) {
+      setResult({
+        status: "invalid",
+        message: tr(
+          "Please enter a valid phone number (at least 8 digits).",
+          "Veuillez saisir un numéro de téléphone valide (au moins 8 chiffres).",
+        ),
+      });
+      return;
+    }
     if (get("checkIn") && get("checkOut") && get("checkOut") <= get("checkIn")) {
       setResult({
         status: "invalid",
