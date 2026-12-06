@@ -171,7 +171,7 @@ export function GuestChat() {
                   </Button>
                 </div>
               )}
-              <div ref={scroller} className="max-h-[28rem] min-h-48 space-y-5 overflow-y-auto p-5" aria-live="polite">
+              <div ref={scroller} className="max-h-[28rem] min-h-0 space-y-5 overflow-y-auto p-5" aria-live="polite">
                 {messages.length === 0 && (
                   <div className="flex flex-wrap justify-center gap-2">
                     {suggestions[lang].map((s) => (
