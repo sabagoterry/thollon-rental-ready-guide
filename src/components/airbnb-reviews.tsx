@@ -25,8 +25,8 @@ export function AirbnbReviews() {
       </div>
       <p className="mt-5 text-xs text-muted-foreground">
         {tr(
-          "Selected Airbnb review excerpts · checked 14 November 2026.",
-          "Extraits d’avis Airbnb sélectionnés · vérifiés le 14 novembre 2026.",
+          "Selected Airbnb review excerpts · checked 6th December 2026.",
+          "Extraits d’avis Airbnb sélectionnés · vérifié le 6 décembre 2026.",
         )}
       </p>
       <Button asChild variant="link" className="mt-2 h-auto px-0 text-accent">
