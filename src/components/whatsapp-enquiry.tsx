@@ -188,24 +188,31 @@ export function WhatsAppEnquiry() {
                 name="email"
                 type="email"
                 autoComplete="email"
-                required
+                placeholder="name@example.com"
                 maxLength={160}
                 disabled={locked}
               />
             </div>
             <div className="grid gap-2">
-              <Label htmlFor={field("phone")}>{tr("Phone (optional)", "Téléphone (facultatif)")}</Label>
+              <Label htmlFor={field("phone")}>{tr("Phone", "Téléphone")}</Label>
               <Input
                 id={field("phone")}
                 name="phone"
                 type="tel"
                 autoComplete="tel"
+                placeholder="+44 7900 123456"
                 maxLength={30}
-                pattern="[+\d\s()\-]*"
                 disabled={locked}
               />
             </div>
           </div>
+          <p className="-mt-2 text-xs text-muted-foreground">
+            {tr(
+              "Please provide at least one contact method so we can reply.",
+              "Indiquez au moins un moyen de contact pour que nous puissions vous répondre.",
+            )}
+          </p>
+
           <div className="grid gap-2">
             <Label htmlFor={field("message")}>{tr("Message", "Message")}</Label>
             <Textarea id={field("message")} name="message" required maxLength={1000} rows={3} disabled={locked} />
