@@ -676,15 +676,6 @@ function Index() {
 
       <Gallery />
 
-               </p>
-            </div>
-            <div className="flex items-center space-x-2 rounded-lg bg-white/10 px-4 py-2.5 text-sm font-medium transition-colors group-hover:bg-white/20">
-              <span>{tr("Take a look", "Jeter un coup d’œil")}</span>
-              <span className="transform transition-transform group-hover:translate-x-1">→</span>
-            </div>
-          </Link>
-        </div>
-      </section>
       <FindUs />
       <GuestChat />
       <SiteFooter />
