@@ -121,7 +121,7 @@ export function WhatsAppEnquiry() {
           className="border-primary-foreground/50 bg-primary-foreground/15 text-primary-foreground hover:bg-primary-foreground/25 hover:text-primary-foreground"
         >
           <MessageCircle />
-          {tr("Send an enquiry", "Envoyer une demande")}
+          {tr("Book your stay", "Réservez votre séjour")}
         </Button>
       </DialogTrigger>
       <DialogContent className="max-h-[90dvh] w-[calc(100%-2rem)] overflow-y-auto rounded-md">
