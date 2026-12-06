@@ -191,198 +191,182 @@ const LocalIcons = [
 function Gallery() {
   const { tr } = useLang();
   return (
-      /* Alpine Escape & Seasons Showcase */
-      <section className="mx-auto w-full max-w-[1440px] px-6 py-16 md:py-24">
-        <div className="mx-auto max-w-6xl text-center">
-          
-          {/* Main Title */}
-          
-          <h2 className="text-4xl font-normal tracking-tight text-slate-700 sm:text-5xl md:text-6xl">
-            {tr("Your Alpine Escape", "Votre escapade alpine")}
-          </h2>
+    /* Alpine Escape & Seasons Showcase */
+    <section className="mx-auto w-full max-w-[1440px] px-6 py-16 md:py-24">
+      <div className="mx-auto max-w-6xl text-center">
+        {/* Main Title */}
 
-          <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-slate-600 sm:text-lg">
-            {tr(
-              "Uncrowded local slopes with lift passes at a fraction of mega-resort prices — plus Châtel, Morzine, and Avoriaz within 45–50 minutes.",
-              "Des pistes fluides et des forfaits bien plus abordables que dans les grandes stations — avec Châtel, Morzine et Avoriaz à 45–50 minutes.",
-            )}
-          </p>
+        <h2 className="text-4xl font-normal tracking-tight text-slate-700 sm:text-5xl md:text-6xl">
+          {tr("Your Alpine Escape", "Votre escapade alpine")}
+        </h2>
 
-          {/* Working Navigation Buttons */}
-          <nav
+        <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-slate-600 sm:text-lg">
+          {tr(
+            "Uncrowded local slopes with lift passes at a fraction of mega-resort prices — plus Châtel, Morzine, and Avoriaz within 45–50 minutes.",
+            "Des pistes fluides et des forfaits bien plus abordables que dans les grandes stations — avec Châtel, Morzine et Avoriaz à 45–50 minutes.",
+          )}
+        </p>
 
-            aria-label={tr("Alpine escape navigation", "Navigation escapade alpine")}
-            className="mt-6 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-base font-medium text-slate-600 md:text-lg"
-          >
-            <Link
-              to="/location"
-              className="transition-colors hover:text-slate-900 focus:outline-none focus:underline"
-            >
-              {tr("Location and views", "Situation et vues")}
-            </Link>
-            <span className="text-slate-300" aria-hidden="true">|</span>
-            <Link
-              to="/explore"
-              className="transition-colors hover:text-slate-900 focus:outline-none focus:underline"
-            >
-              {tr("Explore close by", "Explorer les alentours")}
-            </Link>
-            <span className="text-slate-300" aria-hidden="true">|</span>
-            <Link
-              to="/key-info"
-              className="transition-colors hover:text-slate-900 focus:outline-none focus:underline"
-            >
-              {tr("Key info", "Informations clés")}
-            </Link>
-          </nav>
+        {/* Working Navigation Buttons */}
+        <nav
+          aria-label={tr("Alpine escape navigation", "Navigation escapade alpine")}
+          className="mt-6 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-base font-medium text-slate-600 md:text-lg"
+        >
+          <Link to="/location" className="transition-colors hover:text-slate-900 focus:outline-none focus:underline">
+            {tr("Location and views", "Situation et vues")}
+          </Link>
+          <span className="text-slate-300" aria-hidden="true">
+            |
+          </span>
+          <Link to="/explore" className="transition-colors hover:text-slate-900 focus:outline-none focus:underline">
+            {tr("Explore close by", "Explorer les alentours")}
+          </Link>
+          <span className="text-slate-300" aria-hidden="true">
+            |
+          </span>
+          <Link to="/key-info" className="transition-colors hover:text-slate-900 focus:outline-none focus:underline">
+            {tr("Key info", "Informations clés")}
+          </Link>
+        </nav>
 
-          {/* 4 Seasons Grid with Custom Outline Icons */}
-          <div className="mt-16 grid grid-cols-1 gap-12 sm:grid-cols-2 lg:grid-cols-4">
-            {/* Winter */}
-            <div className="flex flex-col items-center text-center">
-              <div className="mb-6 flex h-24 items-center justify-center text-slate-600">
-                <svg
-                  viewBox="0 0 64 64"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  className="size-20"
-                  aria-hidden="true"
-                >
-                  <line x1="32" y1="6" x2="32" y2="58" />
-                  <line x1="9.5" y1="19" x2="54.5" y2="45" />
-                  <line x1="9.5" y1="45" x2="54.5" y2="19" />
-                  <path d="M32 14 l-5 -5 m5 5 l5 -5" />
-                  <path d="M32 50 l-5 5 m5 -5 l5 5" />
-                  <path d="M16 23 l-2 -7 m2 7 l7 -2" />
-                  <path d="M48 41 l2 7 m-2 -7 l-7 2" />
-                  <path d="M16 41 l-2 7 m2 -7 l7 2" />
-                  <path d="M48 23 l2 -7 m-2 7 l-7 -2" />
-                  <path d="M32 20 l-3 -3 m3 3 l3 -3" />
-                  <path d="M32 44 l-3 3 m3 -3 l3 3" />
-                  <path d="M22 26 l-1 -4 m1 4 l4 -1" />
-                  <path d="M42 38 l1 4 m-1 -4 l-4 1" />
-                  <path d="M22 38 l-1 4 m1 -4 l4 1" />
-                  <path d="M42 26 l1 -4 m-1 4 l-4 -1" />
-                </svg>
-              </div>
-              <h3 className="mb-3 text-2xl font-normal text-slate-800 md:text-3xl">
-                {tr("Winter", "Hiver")}
-              </h3>
-              <p className="max-w-xs text-sm leading-relaxed text-slate-600">
-                {tr(
-                  "Ski the pristine Mémises slopes with the main cable car just a short walk away.",
-                  "Skiez sur les pistes immaculées des Mémises, avec la télécabine principale à quelques pas.",
-                )}
-              </p>
+        {/* 4 Seasons Grid with Custom Outline Icons */}
+        <div className="mt-16 grid grid-cols-1 gap-12 sm:grid-cols-2 lg:grid-cols-4">
+          {/* Winter */}
+          <div className="flex flex-col items-center text-center">
+            <div className="mb-6 flex h-24 items-center justify-center text-slate-600">
+              <svg
+                viewBox="0 0 64 64"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                className="size-20"
+                aria-hidden="true"
+              >
+                <line x1="32" y1="6" x2="32" y2="58" />
+                <line x1="9.5" y1="19" x2="54.5" y2="45" />
+                <line x1="9.5" y1="45" x2="54.5" y2="19" />
+                <path d="M32 14 l-5 -5 m5 5 l5 -5" />
+                <path d="M32 50 l-5 5 m5 -5 l5 5" />
+                <path d="M16 23 l-2 -7 m2 7 l7 -2" />
+                <path d="M48 41 l2 7 m-2 -7 l-7 2" />
+                <path d="M16 41 l-2 7 m2 -7 l7 2" />
+                <path d="M48 23 l2 -7 m-2 7 l-7 -2" />
+                <path d="M32 20 l-3 -3 m3 3 l3 -3" />
+                <path d="M32 44 l-3 3 m3 -3 l3 3" />
+                <path d="M22 26 l-1 -4 m1 4 l4 -1" />
+                <path d="M42 38 l1 4 m-1 -4 l-4 1" />
+                <path d="M22 38 l-1 4 m1 -4 l4 1" />
+                <path d="M42 26 l1 -4 m-1 4 l-4 -1" />
+              </svg>
             </div>
+            <h3 className="mb-3 text-2xl font-normal text-slate-800 md:text-3xl">{tr("Winter", "Hiver")}</h3>
+            <p className="max-w-xs text-sm leading-relaxed text-slate-600">
+              {tr(
+                "Ski the pristine Mémises slopes with the main cable car just a short walk away.",
+                "Skiez sur les pistes immaculées des Mémises, avec la télécabine principale à quelques pas.",
+              )}
+            </p>
+          </div>
 
-            {/* Spring */}
-            <div className="flex flex-col items-center text-center">
-              <div className="mb-6 flex h-24 items-center justify-center text-slate-600">
-                <svg
-                  viewBox="0 0 64 64"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  className="size-20"
-                  aria-hidden="true"
-                >
-                  <path d="M32 38 C30 28 26 18 32 8 C38 18 34 28 32 38 Z" />
-                  <path d="M30 36 C22 28 16 18 24 14 C30 20 31 28 31 36" />
-                  <path d="M34 36 C42 28 48 18 40 14 C34 20 33 28 33 36" />
-                  <path d="M32 38 L32 56" />
-                  <path d="M32 44 C24 44 20 48 20 54" />
-                  <path d="M32 44 C40 44 44 48 44 54" />
-                  <path d="M26 56 C26 48 22 40 18 36" />
-                  <path d="M38 56 C38 48 42 40 46 36" />
-                </svg>
-              </div>
-              <h3 className="mb-3 text-2xl font-normal text-slate-800 md:text-3xl">
-                {tr("Spring", "Printemps")}
-              </h3>
-              <p className="max-w-xs text-sm leading-relaxed text-slate-600">
-                {tr(
-                  "Catch early mountain hikes as the snow melts.",
-                  "Profitez des premières randonnées en montagne à la fonte des neiges.",
-                )}
-              </p>
+          {/* Spring */}
+          <div className="flex flex-col items-center text-center">
+            <div className="mb-6 flex h-24 items-center justify-center text-slate-600">
+              <svg
+                viewBox="0 0 64 64"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                className="size-20"
+                aria-hidden="true"
+              >
+                <path d="M32 38 C30 28 26 18 32 8 C38 18 34 28 32 38 Z" />
+                <path d="M30 36 C22 28 16 18 24 14 C30 20 31 28 31 36" />
+                <path d="M34 36 C42 28 48 18 40 14 C34 20 33 28 33 36" />
+                <path d="M32 38 L32 56" />
+                <path d="M32 44 C24 44 20 48 20 54" />
+                <path d="M32 44 C40 44 44 48 44 54" />
+                <path d="M26 56 C26 48 22 40 18 36" />
+                <path d="M38 56 C38 48 42 40 46 36" />
+              </svg>
             </div>
+            <h3 className="mb-3 text-2xl font-normal text-slate-800 md:text-3xl">{tr("Spring", "Printemps")}</h3>
+            <p className="max-w-xs text-sm leading-relaxed text-slate-600">
+              {tr(
+                "Catch early mountain hikes as the snow melts.",
+                "Profitez des premières randonnées en montagne à la fonte des neiges.",
+              )}
+            </p>
+          </div>
 
-            {/* Summer */}
-            <div className="flex flex-col items-center text-center">
-              <div className="mb-6 flex h-24 items-center justify-center text-slate-600">
-                <svg
-                  viewBox="0 0 64 64"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  className="size-20"
-                  aria-hidden="true"
-                >
-                  <line x1="32" y1="6" x2="32" y2="11" />
-                  <line x1="18" y1="12" x2="21" y2="16" />
-                  <line x1="46" y1="12" x2="43" y2="16" />
-                  <line x1="12" y1="23" x2="17" y2="25" />
-                  <line x1="52" y1="23" x2="47" y2="25" />
-                  <path d="M22 28 A12 12 0 0 1 42 28" />
-                  <path d="M20 54 L38 24 L56 54 Z" />
-                  <path d="M38 24 L38 34 L34 38 L38 42" />
-                  <path d="M8 54 L22 32 L34 54" />
-                  <path d="M22 32 L22 40 L18 44" />
-                </svg>
-              </div>
-              <h3 className="mb-3 text-2xl font-normal text-slate-800 md:text-3xl">
-                {tr("Summer", "Été")}
-              </h3>
-              <p className="max-w-xs text-sm leading-relaxed text-slate-600">
-                {tr(
-                  "Discover alpine ridges, panoramic paragliding, and Lake Geneva's beaches below.",
-                  "Découvrez les crêtes alpines, le parapente panoramique et les plages du Léman en contrebas.",
-                )}
-              </p>
+          {/* Summer */}
+          <div className="flex flex-col items-center text-center">
+            <div className="mb-6 flex h-24 items-center justify-center text-slate-600">
+              <svg
+                viewBox="0 0 64 64"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                className="size-20"
+                aria-hidden="true"
+              >
+                <line x1="32" y1="6" x2="32" y2="11" />
+                <line x1="18" y1="12" x2="21" y2="16" />
+                <line x1="46" y1="12" x2="43" y2="16" />
+                <line x1="12" y1="23" x2="17" y2="25" />
+                <line x1="52" y1="23" x2="47" y2="25" />
+                <path d="M22 28 A12 12 0 0 1 42 28" />
+                <path d="M20 54 L38 24 L56 54 Z" />
+                <path d="M38 24 L38 34 L34 38 L38 42" />
+                <path d="M8 54 L22 32 L34 54" />
+                <path d="M22 32 L22 40 L18 44" />
+              </svg>
             </div>
+            <h3 className="mb-3 text-2xl font-normal text-slate-800 md:text-3xl">{tr("Summer", "Été")}</h3>
+            <p className="max-w-xs text-sm leading-relaxed text-slate-600">
+              {tr(
+                "Discover alpine ridges, panoramic paragliding, and Lake Geneva's beaches below.",
+                "Découvrez les crêtes alpines, le parapente panoramique et les plages du Léman en contrebas.",
+              )}
+            </p>
+          </div>
 
-            {/* Nearby */}
-            <div className="flex flex-col items-center text-center">
-              <div className="mb-6 flex h-24 items-center justify-center text-slate-600">
-                <svg
-                  viewBox="0 0 64 64"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  className="size-20"
-                  aria-hidden="true"
-                >
-                  <path d="M8 44 L20 40 L34 44 L48 40 L56 42 L52 56 L38 58 L24 54 L12 58 Z" />
-                  <path d="M20 40 L24 54" />
-                  <path d="M34 44 L38 58" />
-                  <path d="M32 10 C25.4 10 20 15.4 20 22 C20 31 32 46 32 46 C32 46 44 31 44 22 C44 15.4 38.6 10 32 10 Z" />
-                  <circle cx="32" cy="22" r="4.5" />
-                </svg>
-              </div>
-              <h3 className="mb-3 text-2xl font-normal text-slate-800 md:text-3xl">
-                {tr("Nearby", "À proximité")}
-              </h3>
-              <p className="max-w-xs text-sm leading-relaxed text-slate-600">
-                {tr(
-                  "Unwind with quick trips to Évian-les-Bains, the Swiss Riviera, or reach Châtel, Morzine, and Avoriaz within 45–50 minutes.",
-                  "Détendez-vous lors de courtes escapades à Évian-les-Bains ou sur la Riviera suisse, ou rejoignez Châtel, Morzine et Avoriaz en 45 à 50 minutes.",
-                )}
-              </p>
+          {/* Nearby */}
+          <div className="flex flex-col items-center text-center">
+            <div className="mb-6 flex h-24 items-center justify-center text-slate-600">
+              <svg
+                viewBox="0 0 64 64"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                className="size-20"
+                aria-hidden="true"
+              >
+                <path d="M8 44 L20 40 L34 44 L48 40 L56 42 L52 56 L38 58 L24 54 L12 58 Z" />
+                <path d="M20 40 L24 54" />
+                <path d="M34 44 L38 58" />
+                <path d="M32 10 C25.4 10 20 15.4 20 22 C20 31 32 46 32 46 C32 46 44 31 44 22 C44 15.4 38.6 10 32 10 Z" />
+                <circle cx="32" cy="22" r="4.5" />
+              </svg>
             </div>
+            <h3 className="mb-3 text-2xl font-normal text-slate-800 md:text-3xl">{tr("Nearby", "À proximité")}</h3>
+            <p className="max-w-xs text-sm leading-relaxed text-slate-600">
+              {tr(
+                "Unwind with quick trips to Évian-les-Bains, the Swiss Riviera, or reach Châtel, Morzine, and Avoriaz within 45–50 minutes.",
+                "Détendez-vous lors de courtes escapades à Évian-les-Bains ou sur la Riviera suisse, ou rejoignez Châtel, Morzine et Avoriaz en 45 à 50 minutes.",
+              )}
+            </p>
           </div>
         </div>
-      </section>
-
+      </div>
+    </section>
   );
 }
 
@@ -576,8 +560,12 @@ function Index() {
                 >
                   <h3 className="text-3xl md:text-4xl">{fr ? r.nameFr : r.name}</h3>
                   <div className="mt-4 h-1.5 w-32 rounded-full bg-sunshine" />
-                  <p className="mt-5 text-lg leading-relaxed text-muted-foreground">{fr ? r.textFr : r.text}</p>
-                  <GalleryLink className="mt-6" />
+
+                  {/* New code */}
+                  <p className="mt-5 text-lg leading-relaxed text-muted-foreground">
+                    {fr ? r.textFr : r.text}{" "}
+                    <GalleryLink className="inline-flex align-middle ml-1.5 -translate-y-0.5" />
+                  </p>
                 </div>
               </article>
             );
