@@ -458,7 +458,7 @@ function Index() {
             </div>
 
             {/* Right Column */}
-            <div className="max-w-lg lg:ml-auto lg:mt-20">
+            <<div className="max-w-lg lg:ml-auto lg:mr-6 lg:mt-20">
               <p className="text-lg leading-relaxed opacity-95 drop-shadow-md">
                 <strong className="font-bold">A message from the hosts. </strong>
                 {tr(
