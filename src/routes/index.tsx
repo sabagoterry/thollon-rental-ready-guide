@@ -479,6 +479,19 @@ function Index() {
             </ul>
           </div>
 
+          <div className="mt-6 text-center">
+            <p className="text-xs font-semibold uppercase tracking-widest text-muted-foreground">
+              {tr("Available on request", "Disponible sur demande")}
+            </p>
+            <ul className="mt-2 flex flex-wrap justify-center gap-x-6 gap-y-1 text-sm">
+              {amenityList
+                .filter((item) => "onRequest" in item && item.onRequest)
+                .map((item) => (
+                  <li key={item.en}>• {tr(item.en, item.fr)}</li>
+                ))}
+            </ul>
+          </div>
+
           {/* Desktop (md and up): keep 3D floor plan in the right column */}
           <figure className="hidden md:block">
             <div className="relative mx-auto aspect-[3/4] w-full max-w-[480px]">
