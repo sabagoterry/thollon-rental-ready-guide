@@ -188,7 +188,10 @@ const LocalIcons = [
   { icon: UtensilsCrossed, en: "Restaurants", fr: "Restaurants", modes: [{ icon: Footprints, minutes: 5 }] },
 ];
 
-function Gallery()       {/* Alpine Escape & Seasons Showcase */}
+function Gallery() {
+  const { tr } = useLang();
+  return (
+      /* Alpine Escape & Seasons Showcase */
       <section className="mx-auto w-full max-w-[1440px] px-6 py-16 md:py-24">
         <div className="mx-auto max-w-6xl text-center">
           {/* Main Title */}
