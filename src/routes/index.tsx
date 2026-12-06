@@ -210,21 +210,24 @@ function Gallery() {
         {/* Working Navigation Buttons */}
         <nav
           aria-label={tr("Alpine escape navigation", "Navigation escapade alpine")}
-          className="mt-6 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-base font-medium text-slate-600 md:text-lg"
+          className="mt-8 inline-flex flex-wrap items-center justify-center divide-x divide-border rounded-full border border-border bg-card p-1 shadow-xs"
         >
-          <Link to="/location" className="transition-colors hover:text-slate-900 focus:outline-none focus:underline">
+          <Link
+            to="/location"
+            className="rounded-full px-4 py-1.5 text-sm font-medium text-foreground transition-colors hover:bg-primary/10 hover:text-primary sm:text-base"
+          >
             {tr("Location and views", "Situation et vues")}
           </Link>
-          <span className="text-slate-300" aria-hidden="true">
-            |
-          </span>
-          <Link to="/explore" className="transition-colors hover:text-slate-900 focus:outline-none focus:underline">
+          <Link
+            to="/explore"
+            className="rounded-full px-4 py-1.5 text-sm font-medium text-foreground transition-colors hover:bg-primary/10 hover:text-primary sm:text-base"
+          >
             {tr("Explore close by", "Explorer les alentours")}
           </Link>
-          <span className="text-slate-300" aria-hidden="true">
-            |
-          </span>
-          <Link to="/key-info" className="transition-colors hover:text-slate-900 focus:outline-none focus:underline">
+          <Link
+            to="/key-info"
+            className="rounded-full px-4 py-1.5 text-sm font-medium text-foreground transition-colors hover:bg-primary/10 hover:text-primary sm:text-base"
+          >
             {tr("Key info", "Informations clés")}
           </Link>
         </nav>
