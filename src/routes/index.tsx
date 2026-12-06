@@ -194,13 +194,23 @@ function Gallery() {
       /* Alpine Escape & Seasons Showcase */
       <section className="mx-auto w-full max-w-[1440px] px-6 py-16 md:py-24">
         <div className="mx-auto max-w-6xl text-center">
+          
           {/* Main Title */}
+          
           <h2 className="text-4xl font-normal tracking-tight text-slate-700 sm:text-5xl md:text-6xl">
             {tr("Your Alpine Escape", "Votre escapade alpine")}
           </h2>
 
+          <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-slate-600 sm:text-lg">
+            {tr(
+              "Uncrowded local slopes with lift passes at a fraction of mega-resort prices — plus Châtel, Morzine, and Avoriaz within 45–50 minutes.",
+              "Des pistes fluides et des forfaits bien plus abordables que dans les grandes stations — avec Châtel, Morzine et Avoriaz à 45–50 minutes.",
+            )}
+          </p>
+
           {/* Working Navigation Buttons */}
           <nav
+
             aria-label={tr("Alpine escape navigation", "Navigation escapade alpine")}
             className="mt-6 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-base font-medium text-slate-600 md:text-lg"
           >
