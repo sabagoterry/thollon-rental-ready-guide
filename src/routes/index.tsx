@@ -580,8 +580,8 @@ function Index() {
               <h3 className="mb-2 font-medium text-slate-800">{tr("Nearby & Beyond", "À proximité et au-delà")}</h3>
               <p className="text-sm leading-relaxed text-slate-600">
                 {tr(
-                  "Unwind anytime with quick trips to Évian-les-Bains, the Swiss Riviera, and Geneva.",
-                  "Détendez-vous en toute saison avec des escapades à Évian-les-Bains, sur la Riviera suisse et à Genève.",
+                  "Unwind with quick trips to Évian-les-Bains, the Swiss Riviera, or reach Châtel, Morzine, and Avoriaz within 45–50 minutes.",
+                  "Détendez-vous lors de courtes escapades à Évian-les-Bains ou sur la Riviera suisse, ou rejoignez Châtel, Morzine et Avoriaz en 45 à 50 minutes.",
                 )}
               </p>
             </div>
