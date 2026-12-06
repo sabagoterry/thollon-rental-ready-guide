@@ -471,11 +471,13 @@ function Index() {
               {tr("Amenities", "Équipements")}
             </h3>
             <ul className="mt-4 columns-1 sm:columns-2 gap-x-6 space-y-2 text-muted-foreground">
-              {amenityList.map((a) => (
-                <li key={a.en} className="break-inside-avoid">
-                  {fr ? a.fr : a.en}
-                </li>
-              ))}
+              {amenityList
+                .filter((a) => !("onRequest" in a && a.onRequest))
+                .map((a) => (
+                  <li key={a.en} className="break-inside-avoid">
+                    {fr ? a.fr : a.en}
+                  </li>
+                ))}
             </ul>
           </div>
 
