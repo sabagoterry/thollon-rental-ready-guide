@@ -533,6 +533,12 @@ function Index() {
               {tr("Your Alpine Escape", "Votre escapade alpine")}
             </h2>
             <div className="mx-auto mt-4 h-[2px] w-16 bg-slate-400" />
+            <p className="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-slate-600 sm:text-lg">
+              {tr(
+                "Uncrowded local slopes with lift passes at a fraction of mega-resort prices — plus Châtel, Morzine, and Avoriaz within 45–50 minutes.",
+                "Des pistes fluides et des forfaits bien plus abordables que dans les grandes stations — avec Châtel, Morzine et Avoriaz à 45–50 minutes.",
+              )}
+            </p>
           </div>
 
           {/* Seasonal Grid */}
