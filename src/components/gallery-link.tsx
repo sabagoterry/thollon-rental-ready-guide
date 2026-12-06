@@ -12,10 +12,10 @@ export function GalleryLink({ className = "" }: { className?: string }) {
       asChild
       variant="outline"
       size="icon"
-      className={`size-12 rounded-full border border-border bg-card/95 shadow-md transition-transform hover:scale-105 hover:bg-card ${className}`}
+      className={`size-8 rounded-full border border-border bg-card/95 p-1 shadow-sm transition-transform hover:scale-110 hover:bg-card ${className}`}
     >
       <Link to="/gallery" aria-label={label} title={label}>
-        <img src={galleryIcon} alt="" className="size-10 rounded-full object-contain" />
+        <img src={galleryIcon} alt="" className="size-full rounded-full object-contain" />
       </Link>
     </Button>
   );
