@@ -213,6 +213,13 @@ export function WhatsAppEnquiry() {
             )}
           </p>
 
+          <p className="-mt-2 text-xs text-muted-foreground">
+            {tr(
+              "Please provide at least one contact method so we can reply.",
+              "Indiquez au moins un moyen de contact pour que nous puissions vous répondre.",
+            )}
+          </p>
+
           <div className="grid gap-2">
             <Label htmlFor={field("message")}>{tr("Message", "Message")}</Label>
             <Textarea id={field("message")} name="message" required maxLength={1000} rows={3} disabled={locked} />
