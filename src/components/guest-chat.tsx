@@ -268,7 +268,7 @@ export function GuestChat() {
         </div>
 
         {/* Bottom half: Full-width reviews without dividing line and with cleaner spacing */}
-        <div className="mt-8">
+        <div className="mt-5">
           <AirbnbReviews />
         </div>
       </div>
