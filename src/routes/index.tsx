@@ -577,7 +577,7 @@ function Index() {
             {/* Nearby */}
             <div className="flex flex-col rounded-xl border border-slate-100 bg-slate-50 p-6 transition-shadow duration-200 hover:shadow-md">
               <div className="mb-3 text-2xl">📍</div>
-              <h3 className="mb-2 font-medium text-slate-800">{tr("Nearby", "À proximité")}</h3>
+              <h3 className="mb-2 font-medium text-slate-800">{tr("Nearby & Beyond", "À proximité et au-delà")}</h3>
               <p className="text-sm leading-relaxed text-slate-600">
                 {tr(
                   "Unwind anytime with quick trips to Évian-les-Bains, the Swiss Riviera, and Geneva.",
