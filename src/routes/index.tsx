@@ -209,12 +209,7 @@ function Gallery() {
         </Link>
 
         {/* Middle: Center-Aligned Descriptive Text (no dividing lines) */}
-        <p className="min-w-0 text-center text-lg font-normal leading-snug opacity-95 md:col-span-4 md:px-4 md:text-xl">
-          {tr(
-            "Uncrowded local slopes with lift passes at a fraction of mega-resort prices — plus Châtel, Morzine, and Avoriaz within 45–50 minutes.",
-            "Des pistes fluides et des forfaits bien plus abordables que dans les grandes stations — avec Châtel, Morzine et Avoriaz à 45–50 minutes.",
-          )}
-        </p>
+        <p className="min-w-0 text-center text-lg font-normal leading-snug opacity-95 md:col-span-4 md:px-4 md:text-xl"></p>
 
         {/* Right: Explore Close By -> /explore */}
         <Link
