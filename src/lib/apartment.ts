@@ -51,11 +51,11 @@ export const amenityList = [
   { en: "Fondue", fr: "Fondue" },
   { en: "Hairdryer", fr: "Sèche-cheveux" },
   { en: "Iron", fr: "Fer à repasser" },
-  { en: "Available on Request", fr: "*disponible sur demande" },
-  { en: "Travel cot", fr: "Lit parapluie", onRequest: true },
-  { en: "High chair", fr: "Chaise haute", onRequest: true },
-  { en: "Towels", fr: "Serviettes", onRequest: true },
-  { en: "Bed linen", fr: "Linge de lit", onRequest: true },
+  { en: "--  Available on Request  --", fr: "--  disponible sur demande  --" },
+  { en: "    Travel cot", fr: "    Lit parapluie", onRequest: true },
+  { en: "    High chair", fr: "    Chaise haute", onRequest: true },
+  { en: "    Towels", fr: "    Serviettes", onRequest: true },
+  { en: "    Bed linen", fr: "    Linge de lit", onRequest: true },
 ] as const;
 
 export const sleepingCapacity = {
