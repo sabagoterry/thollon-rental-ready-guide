@@ -143,7 +143,7 @@ export function GuestChat() {
 
   return (
     <section id="ask" className="band-soft">
-      <div className="mx-auto max-w-6xl px-6 py-20">
+      <div className="mx-auto max-w-6xl px-6 py-10">
         {/* Top half: Questions on the left, interactive chat on the right */}
         <div className="grid items-start gap-x-12 gap-y-8 lg:grid-cols-2">
           <div className="min-w-0">
