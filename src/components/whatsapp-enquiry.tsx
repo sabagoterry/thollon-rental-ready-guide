@@ -215,8 +215,8 @@ export function WhatsAppEnquiry() {
 
           <p className="-mt-2 text-xs text-muted-foreground">
             {tr(
-              "Please provide at least one contact method so we can reply.",
-              "Indiquez au moins un moyen de contact pour que nous puissions vous répondre.",
+              "Submitting this form generates a WhatsApp message to the owner.",
+              "L'envoi de ce formulaire génère un message WhatsApp destiné au propriétaire.",
             )}
           </p>
 
