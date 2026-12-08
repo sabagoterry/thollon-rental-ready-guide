@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Link } from "@tanstack/react-router";
+import { Link, useLocation } from "@tanstack/react-router";
 import { LogoMark } from "@/components/logo-mark";
 import { LanguageToggle } from "@/components/language-toggle";
 import { Button } from "@/components/ui/button";
@@ -12,24 +12,18 @@ import galleryIcon from "@/assets/navigation-gallery.png";
 import locationIcon from "@/assets/navigation-location.png";
 import { useLang } from "@/lib/i18n";
 
+const SECTIONS = [
+  { href: "#availability", en: "Availability", fr: "Disponibilités", image: calendarIcon },
+  { to: "/gallery", en: "Gallery", fr: "Galerie", image: galleryIcon },
+  { to: "/location", en: "Location", fr: "Situation", image: localIcon },
+  { to: "/getting-here", en: "Getting here", fr: "Venir", image: directionsIcon },
+  { to: "/key-info", en: "Key Info", fr: "Informations clés", image: locationIcon },
+  { href: "#ask", en: "Ask us", fr: "Questions", image: null },
+] as const;
+
 export function HomeHeader() {
   const { tr } = useLang();
-  const [scrolled, setScrolled] = useState(false);
-  useEffect(() => {
-    const update = () => setScrolled(window.scrollY > 100);
-    update();
-    window.addEventListener("scroll", update, { passive: true });
-    return () => window.removeEventListener("scroll", update);
-  }, []);
-
-  const sections = [
-    { href: "#availability", en: "Availability", fr: "Disponibilités", image: calendarIcon },
-    { to: "/gallery", en: "Gallery", fr: "Galerie", image: galleryIcon },
-    { to: "/location", en: "Location", fr: "Situation", image: localIcon },
-    { to: "/getting-here", en: "Getting here", fr: "Venir", image: directionsIcon },
-    { to: "/key-info", en: "Key Info", fr: "Informations clés", image: locationIcon },
-    { href: "#ask", en: "Ask us", fr: "Questions", image: null },
-  ] as const;
+  const sections = SECTIONS;
 
   return (
     <>
@@ -76,12 +70,32 @@ export function HomeHeader() {
         </div>
       </header>
 
-      {scrolled && (
+    </>
+  );
+}
+
+/** Floating section dock shown on every page (mounted once in the root layout). */
+export function SectionDock() {
+  const { tr } = useLang();
+  const { pathname } = useLocation();
+  const onHome = pathname === "/";
+  const [scrolled, setScrolled] = useState(false);
+  useEffect(() => {
+    const update = () => setScrolled(window.scrollY > 100);
+    update();
+    window.addEventListener("scroll", update, { passive: true });
+    return () => window.removeEventListener("scroll", update);
+  }, []);
+  const visible = !onHome || scrolled;
+
+  return (
+    <>
+      {visible && (
         <nav
           aria-label={tr("Sections", "Sections")}
           className="fixed right-3 top-24 z-40 hidden flex-col items-end gap-2 md:flex"
         >
-          {sections.map((s) => {
+          {SECTIONS.map((s) => {
             const label = tr(s.en, s.fr);
             const icon = s.image ? (
               <img src={s.image} alt="" className="size-11 rounded-full object-contain" />
@@ -95,9 +109,9 @@ export function HomeHeader() {
                     {icon}
                   </Link>
                 ) : (
-                  <a href={s.href} aria-label={label} title={label}>
+                  <Link to="/" hash={s.href.slice(1)} aria-label={label} title={label}>
                     {icon}
-                  </a>
+                  </Link>
                 )}
               </Button>
             );
