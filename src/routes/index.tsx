@@ -210,26 +210,17 @@ function Gallery() {
         {/* Working Navigation Buttons */}
         <nav
           aria-label={tr("Alpine escape navigation", "Navigation escapade alpine")}
-          className="mt-8 inline-flex flex-wrap items-center justify-center divide-x divide-border rounded-full border border-border bg-card p-1 shadow-xs"
+          className="mt-8 flex flex-wrap items-center justify-center gap-3 sm:gap-4"
         >
-          <Link
-            to="/location"
-            className="rounded-full px-4 py-1.5 text-sm font-medium text-foreground transition-colors hover:bg-primary/10 hover:text-primary sm:text-base"
-          >
-            {tr("Location and views", "Situation et vues")}
-          </Link>
-          <Link
-            to="/explore"
-            className="rounded-full px-4 py-1.5 text-sm font-medium text-foreground transition-colors hover:bg-primary/10 hover:text-primary sm:text-base"
-          >
-            {tr("Explore close by", "Explorer les alentours")}
-          </Link>
-          <Link
-            to="/key-info"
-            className="rounded-full px-4 py-1.5 text-sm font-medium text-foreground transition-colors hover:bg-primary/10 hover:text-primary sm:text-base"
-          >
-            {tr("Key info", "Informations clés")}
-          </Link>
+          <Button asChild size="lg">
+            <Link to="/location">{tr("Location and views", "Situation et vues")}</Link>
+          </Button>
+          <Button asChild size="lg">
+            <Link to="/explore">{tr("Explore close by", "Explorer les alentours")}</Link>
+          </Button>
+          <Button asChild size="lg">
+            <Link to="/key-info">{tr("Key info", "Informations clés")}</Link>
+          </Button>
         </nav>
 
         {/* 4 Seasons Grid with Custom Outline Icons */}
