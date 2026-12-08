@@ -187,7 +187,6 @@ const LocalIcons = [
   { icon: Martini, en: "Bars", fr: "Bars", modes: [{ icon: Footprints, minutes: 5 }] },
   { icon: UtensilsCrossed, en: "Restaurants", fr: "Restaurants", modes: [{ icon: Footprints, minutes: 5 }] },
 ];
-
 function Gallery() {
   const { tr } = useLang();
   return (
@@ -195,12 +194,11 @@ function Gallery() {
     <section className="mx-auto w-full max-w-[1440px] px-6 py-16 md:py-24">
       <div className="mx-auto max-w-6xl text-center">
         {/* Main Title */}
-
-        <h2 className="text-4xl font-normal tracking-tight text-slate-700 sm:text-5xl md:text-6xl">
+        <h2 className="text-4xl text-primary sm:text-5xl md:text-6xl">
           {tr("Your Alpine Escape", "Votre escapade alpine")}
         </h2>
 
-        <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-slate-600 sm:text-lg">
+        <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg">
           {tr(
             "Uncrowded local slopes with lift passes at a fraction of mega-resort prices — plus Châtel, Morzine, and Avoriaz within 45–50 minutes.",
             "Des pistes fluides et des forfaits bien plus abordables que dans les grandes stations — avec Châtel, Morzine et Avoriaz à 45–50 minutes.",
@@ -227,7 +225,7 @@ function Gallery() {
         <div className="mt-16 grid grid-cols-1 gap-12 sm:grid-cols-2 lg:grid-cols-4">
           {/* Winter */}
           <div className="flex flex-col items-center text-center">
-            <div className="mb-6 flex h-24 items-center justify-center text-slate-600">
+            <div className="mb-4 flex h-20 items-center justify-center text-primary">
               <svg
                 viewBox="0 0 64 64"
                 fill="none"
@@ -235,7 +233,7 @@ function Gallery() {
                 strokeWidth="2"
                 strokeLinecap="round"
                 strokeLinejoin="round"
-                className="size-20"
+                className="size-14"
                 aria-hidden="true"
               >
                 <line x1="32" y1="6" x2="32" y2="58" />
@@ -255,8 +253,8 @@ function Gallery() {
                 <path d="M42 26 l1 -4 m-1 4 l-4 -1" />
               </svg>
             </div>
-            <h3 className="mb-3 text-2xl font-normal text-slate-800 md:text-3xl">{tr("Winter", "Hiver")}</h3>
-            <p className="max-w-xs text-sm leading-relaxed text-slate-600">
+            <h3 className="mb-2 text-xl md:text-2xl text-foreground">{tr("Winter", "Hiver")}</h3>
+            <p className="max-w-xs text-sm leading-relaxed text-muted-foreground">
               {tr(
                 "Ski the pristine Mémises slopes with the main cable car just a short walk away.",
                 "Skiez sur les pistes immaculées des Mémises, avec la télécabine principale à quelques pas.",
@@ -266,7 +264,7 @@ function Gallery() {
 
           {/* Spring */}
           <div className="flex flex-col items-center text-center">
-            <div className="mb-6 flex h-24 items-center justify-center text-slate-600">
+            <div className="mb-4 flex h-20 items-center justify-center text-primary">
               <svg
                 viewBox="0 0 64 64"
                 fill="none"
@@ -274,7 +272,7 @@ function Gallery() {
                 strokeWidth="2"
                 strokeLinecap="round"
                 strokeLinejoin="round"
-                className="size-20"
+                className="size-14"
                 aria-hidden="true"
               >
                 <path d="M32 38 C30 28 26 18 32 8 C38 18 34 28 32 38 Z" />
@@ -287,8 +285,8 @@ function Gallery() {
                 <path d="M38 56 C38 48 42 40 46 36" />
               </svg>
             </div>
-            <h3 className="mb-3 text-2xl font-normal text-slate-800 md:text-3xl">{tr("Spring", "Printemps")}</h3>
-            <p className="max-w-xs text-sm leading-relaxed text-slate-600">
+            <h3 className="mb-2 text-xl md:text-2xl text-foreground">{tr("Spring", "Printemps")}</h3>
+            <p className="max-w-xs text-sm leading-relaxed text-muted-foreground">
               {tr(
                 "Catch early mountain hikes as the snow melts.",
                 "Profitez des premières randonnées en montagne à la fonte des neiges.",
@@ -298,7 +296,7 @@ function Gallery() {
 
           {/* Summer */}
           <div className="flex flex-col items-center text-center">
-            <div className="mb-6 flex h-24 items-center justify-center text-slate-600">
+            <div className="mb-4 flex h-20 items-center justify-center text-primary">
               <svg
                 viewBox="0 0 64 64"
                 fill="none"
@@ -306,7 +304,7 @@ function Gallery() {
                 strokeWidth="2"
                 strokeLinecap="round"
                 strokeLinejoin="round"
-                className="size-20"
+                className="size-14"
                 aria-hidden="true"
               >
                 <line x1="32" y1="6" x2="32" y2="11" />
@@ -321,8 +319,8 @@ function Gallery() {
                 <path d="M22 32 L22 40 L18 44" />
               </svg>
             </div>
-            <h3 className="mb-3 text-2xl font-normal text-slate-800 md:text-3xl">{tr("Summer", "Été")}</h3>
-            <p className="max-w-xs text-sm leading-relaxed text-slate-600">
+            <h3 className="mb-2 text-xl md:text-2xl text-foreground">{tr("Summer", "Été")}</h3>
+            <p className="max-w-xs text-sm leading-relaxed text-muted-foreground">
               {tr(
                 "Discover alpine ridges, panoramic paragliding, and Lake Geneva's beaches below.",
                 "Découvrez les crêtes alpines, le parapente panoramique et les plages du Léman en contrebas.",
@@ -332,7 +330,7 @@ function Gallery() {
 
           {/* Nearby */}
           <div className="flex flex-col items-center text-center">
-            <div className="mb-6 flex h-24 items-center justify-center text-slate-600">
+            <div className="mb-4 flex h-20 items-center justify-center text-primary">
               <svg
                 viewBox="0 0 64 64"
                 fill="none"
@@ -340,7 +338,7 @@ function Gallery() {
                 strokeWidth="2"
                 strokeLinecap="round"
                 strokeLinejoin="round"
-                className="size-20"
+                className="size-14"
                 aria-hidden="true"
               >
                 <path d="M8 44 L20 40 L34 44 L48 40 L56 42 L52 56 L38 58 L24 54 L12 58 Z" />
@@ -350,8 +348,8 @@ function Gallery() {
                 <circle cx="32" cy="22" r="4.5" />
               </svg>
             </div>
-            <h3 className="mb-3 text-2xl font-normal text-slate-800 md:text-3xl">{tr("Nearby", "À proximité")}</h3>
-            <p className="max-w-xs text-sm leading-relaxed text-slate-600">
+            <h3 className="mb-2 text-xl md:text-2xl text-foreground">{tr("Nearby", "À proximité")}</h3>
+            <p className="max-w-xs text-sm leading-relaxed text-muted-foreground">
               {tr(
                 "Unwind with quick trips to Évian-les-Bains, the Swiss Riviera, or reach Châtel, Morzine, and Avoriaz within 45–50 minutes.",
                 "Détendez-vous lors de courtes escapades à Évian-les-Bains ou sur la Riviera suisse, ou rejoignez Châtel, Morzine et Avoriaz en 45 à 50 minutes.",
