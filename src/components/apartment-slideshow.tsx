@@ -42,15 +42,52 @@ import theFrontDoor from "@/assets/photos/TheFrontDoor.png";
 import theWholeBlock from "@/assets/photos/TheWholeBlock.png";
 import utensilsRack from "@/assets/photos/UtensilsRack.png";
 
+];
+
 const slides = [
-  { src: living, en: "Living and dining room", fr: "Séjour et salle à manger" },
-  { src: lounge, en: "Armchairs and dresser", fr: "Fauteuils et commode" },
-  { src: sofabed, en: "Sofa bed made up", fr: "Canapé-lit déplié" },
-  { src: kitchen, en: "Kitchen", fr: "Cuisine" },
-  { src: master, en: "Double bedroom", fr: "Chambre double" },
-  { src: bunkroom, en: "Bunk beds", fr: "Lits superposés" },
-  { src: shower, en: "Shower room", fr: "Salle d’eau" },
-  { src: bath, en: "Bathroom", fr: "Salle de bains" },
+  // Exterior & Entrance
+  { src: theWholeBlock, en: "Les Cyclamens chalet building", fr: "Le bâtiment des Cyclamens" },
+  { src: sceneOfTheBlock, en: "Residence and grounds", fr: "La résidence et ses abords" },
+  { src: theFrontDoor, en: "Front entrance", fr: "Entrée principale" },
+
+  // Living & Dining
+  { src: livingRoomCorner, en: "Living and dining area", fr: "Séjour et coin repas" },
+  { src: loungeSpread, en: "Lounge with picture window", fr: "Salon avec grande baie vitrée" },
+  { src: justTheSettee, en: "Comfortable sofa seating", fr: "Canapé confortable" },
+  { src: tableChairsTelly, en: "Dining table and TV corner", fr: "Table à manger et coin télévision" },
+  { src: tableTellyBureau, en: "Dining area and bureau", fr: "Espace repas et secrétaire" },
+  { src: blackTableCorner, en: "Dining corner detail", fr: "Détail du coin repas" },
+  { src: bureau, en: "Writing bureau and mirror", fr: "Secrétaire et miroir" },
+
+  // Kitchen
+  { src: utensilsRack, en: "Kitchen cookware and equipment", fr: "Batterie de cuisine et équipements" },
+  { src: kitchenSink, en: "Kitchen sink and worktop", fr: "Évier et plan de travail" },
+
+  // Double Bedroom
+  { src: dblBedAsItIs, en: "Master double bedroom", fr: "Chambre double principale" },
+  { src: dblBedThruWindow, en: "Double bed with mountain light", fr: "Lit double baigné de lumière" },
+  { src: moreDblBedWindow, en: "Bedroom aspect", fr: "Vue d'ensemble de la chambre" },
+
+  // Bunk Room
+  { src: justTheBunks, en: "Bunk beds", fr: "Lits superposés" },
+  { src: bothBunksWindow, en: "Bunk bedroom with window", fr: "Chambre avec lits superposés et fenêtre" },
+  { src: bunkRoomThruWindow, en: "Bunk room view", fr: "Perspective chambre lits superposés" },
+  { src: moodyBunksStepLadder, en: "Bunk bed access ladder", fr: "Échelle d'accès aux lits superposés" },
+  { src: moodyBunksMirror, en: "Bunk room dresser & mirror", fr: "Miroir et rangements" },
+
+  // Bathroom & Ensuite
+  { src: bathSinkBR, en: "Family bathroom vanity", fr: "Vasque de la salle de bains" },
+  { src: bathSinkToiletBR, en: "Family bathroom", fr: "Salle de bains familiale" },
+  { src: justTheShowerES, en: "Ensuite shower", fr: "Douche de la salle d’eau privative" },
+  { src: showerHeadES, en: "Shower detail", fr: "Détail de la douche" },
+  { src: sinkMirrorWallES, en: "Ensuite basin and mirror", fr: "Vasque et miroir attenants" },
+  { src: mirrorSinkShowerES, en: "Ensuite shower room overview", fr: "Vue d'ensemble de la salle d’eau" },
+
+  // Balconies & Mountain Views
+  { src: longBalcony, en: "South-facing front balcony", fr: "Balcon avant exposé sud" },
+  { src: tableChairsBalcony, en: "Balcony dining with mountain views", fr: "Repas sur le balcon face aux montagnes" },
+  { src: tableChairsClouds, en: "Alpine cloudscape from the balcony", fr: "Vue sur les sommets depuis le balcon" },
+  { src: balconyBack, en: "North-facing rear balcony", fr: "Balcon arrière exposé nord" },
 ];
 
 export function ApartmentSlideshow() {
