@@ -67,15 +67,15 @@ import { FindUs } from "@/components/find-us";
 import { useLang } from "@/lib/i18n";
 
 //Apartment inside Images
-import exterior from "@/assets/photos/exterior.jpg";
-import living from "@/assets/photos/living.jpg";
-import building from "@/assets/photos/cyclamens-building.png";
-import buildingMobile from "@/assets/photos/cyclamens-building-Mobile.png";
-import master from "@/assets/photos/master.jpg";
-import bunks from "@/assets/photos/BunkRoom.jpg";
-import kitchen from "@/assets/photos/kitchen.jpg";
-import shower from "@/assets/photos/shower-without-air-freshener.jpg";
-import bath from "@/assets/photos/bath-sharp.jpg";
+import exterior from "@/assets/photos/SceneOfTheBlock.png";
+import living from "@/assets/photos/LoungeSpread.png";
+import building from "@/assets/photos/TheWholeBlock.png";
+import buildingMobile from "@/assets/photos/TheWholeBlock.png";
+import master from "@/assets/photos/DblBedAndThruTheWindow.png";
+import bunks from "@/assets/photos/BothBunksWindow.png";
+import kitchen from "@/assets/photos/UtensilsRack.png";
+import shower from "@/assets/photos/MirrorSinkShowerES.png";
+import bath from "@/assets/photos/BathSinkTolietBR.png";
 
 const AIRBNB_URL = "https://www.airbnb.co.uk/rooms/1300151240294300447";
 
