@@ -19,7 +19,6 @@ import longBalcony from "@/assets/photos/LongBalcony.png";
 import loungeSpread from "@/assets/photos/LoungeSpread.png";
 import mirrorSinkShowerES from "@/assets/photos/MirrorSinkShowerES.png";
 import moodyBunksMirror from "@/assets/photos/MoodyBunksMirror.png";
-import moodyBunksStepLadder from "@/assets/photos/MoodyBunksStepLadder.png";
 import moreDblBedWindow from "@/assets/photos/MoreDblBedAndThruTheWindow.png";
 import sceneOfTheBlock from "@/assets/photos/SceneOfTheBlock.png";
 import showerHeadES from "@/assets/photos/ShowerHeadES.png";
@@ -61,7 +60,6 @@ const slides = [
   { src: justTheBunks, en: "Bunk beds", fr: "Lits superposés" },
   { src: bothBunksWindow, en: "Bunk bedroom with window", fr: "Chambre avec lits superposés et fenêtre" },
   { src: bunkRoomThruWindow, en: "Bunk room view", fr: "Perspective chambre lits superposés" },
-  { src: moodyBunksStepLadder, en: "Bunk bed access ladder", fr: "Échelle d'accès aux lits superposés" },
   { src: moodyBunksMirror, en: "Bunk room dresser & mirror", fr: "Miroir et rangements" },
 
   // Bathroom & Ensuite

@@ -21,9 +21,9 @@ describe('Apartment slideshow', () => {
     const view = render(<ApartmentSlideshow />);
     act(() => vi.advanceTimersByTime(3000));
     fireEvent.click(view.getByRole('button', { name: 'Previous photo' }));
-    expect(view.container.querySelectorAll('img')[29]!.getAttribute('aria-hidden')).toBe('false');
+    expect(view.container.querySelectorAll('img')[28]!.getAttribute('aria-hidden')).toBe('false');
     act(() => vi.advanceTimersByTime(3999));
-    expect(view.container.querySelectorAll('img')[29]!.getAttribute('aria-hidden')).toBe('false');
+    expect(view.container.querySelectorAll('img')[28]!.getAttribute('aria-hidden')).toBe('false');
     fireEvent.click(view.getByRole('button', { name: 'Next photo' }));
     expect(view.container.querySelectorAll('img')[0]!.getAttribute('aria-hidden')).toBe('false');
   });
