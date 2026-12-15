@@ -45,7 +45,7 @@ const slides = [
   { src: tableChairsTelly, en: "Dining table and TV corner", fr: "Table à manger et coin télévision" },
   { src: tableTellyBureau, en: "Dining & Drinks Nook", fr: "Coin repas et boissons" },
   { src: blackTableCorner, en: "Dining corner detail", fr: "Détail du coin repas" },
-  { src: bureau, en: "Writing bureau and mirror", fr: "Secrétaire et miroir" },
+  { src: bureau, en: "Fridge and Glasses", fr: "Réfrigérateur et verres" },
 
   // Kitchen
   { src: utensilsRack, en: "Kitchen cookware and equipment", fr: "Batterie de cuisine et équipements" },
