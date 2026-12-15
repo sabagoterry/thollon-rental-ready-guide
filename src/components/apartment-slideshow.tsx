@@ -43,7 +43,7 @@ const slides = [
   { src: loungeSpread, en: "Lounge with picture window", fr: "Salon avec grande baie vitrée" },
   { src: justTheSettee, en: "Comfortable sofa seating", fr: "Canapé confortable" },
   { src: tableChairsTelly, en: "Dining table and TV corner", fr: "Table à manger et coin télévision" },
-  { src: tableTellyBureau, en: "Dining area and bureau", fr: "Espace repas et secrétaire" },
+  { src: tableTellyBureau, en: "Dining & Drinks Nook", fr: "Coin repas et boissons" },
   { src: blackTableCorner, en: "Dining corner detail", fr: "Détail du coin repas" },
   { src: bureau, en: "Writing bureau and mirror", fr: "Secrétaire et miroir" },
 
