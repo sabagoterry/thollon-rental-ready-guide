@@ -10,6 +10,37 @@ import master from "@/assets/photos/master.jpg";
 import bunkroom from "@/assets/photos/BunkRoom.jpg";
 import shower from "@/assets/photos/shower-without-air-freshener.jpg";
 import bath from "@/assets/photos/bath-sharp.jpg";
+import balconyBack from "@/assets/photos/BalconyBack.png";
+import bathSinkBR from "@/assets/photos/BathSinkBR.png";
+import bathSinkToiletBR from "@/assets/photos/BathSinkTolietBR.png";
+import blackTableCorner from "@/assets/photos/BlackTableCorner.png";
+import bothBunksWindow from "@/assets/photos/BothBunksWindow.png";
+import bunkRoomThruWindow from "@/assets/photos/BuckRoomThruWindow.png";
+import bureau from "@/assets/photos/Bureau.png";
+import dblBedThruWindow from "@/assets/photos/DblBedAndThruTheWindow.png";
+import dblBedAsItIs from "@/assets/photos/DblBedAsItIs.png";
+import frontDoor from "@/assets/photos/FrontDoor.png";
+import justTheBunks from "@/assets/photos/JustTheBunks.png";
+import justTheSettee from "@/assets/photos/JustTheSettee.png";
+import justTheShowerES from "@/assets/photos/JustTheShowerES.png";
+import livingRoomCorner from "@/assets/photos/LivingRoomCornerAngle.png";
+import longBalcony from "@/assets/photos/LongBalcony.png";
+import loungeSpread from "@/assets/photos/LoungeSpread.png";
+import mirrorSinkShowerES from "@/assets/photos/MirrorSinkShowerES.png";
+import moodyBunksMirror from "@/assets/photos/MoodyBunksMirror.png";
+import moodyBunksStepLadder from "@/assets/photos/MoodyBunksStepLadder.png";
+import moreDblBedWindow from "@/assets/photos/MoreDblBedAndThruTheWindow.png";
+import sceneOfTheBlock from "@/assets/photos/SceneOfTheBlock.png";
+import showerHeadES from "@/assets/photos/ShowerHeadES.png";
+import kitchenSink from "@/assets/photos/Sink.png";
+import sinkMirrorWallES from "@/assets/photos/SinkMirrorWallES.png";
+import tableChairsBalcony from "@/assets/photos/TableChairsBalcony.png";
+import tableChairsClouds from "@/assets/photos/TableChairsClouds.png";
+import tableChairsTelly from "@/assets/photos/TableChairsTellyWindow.png";
+import tableTellyBureau from "@/assets/photos/TableTellyBureauMirror.png";
+import theFrontDoor from "@/assets/photos/TheFrontDoor.png";
+import theWholeBlock from "@/assets/photos/TheWholeBlock.png";
+import utensilsRack from "@/assets/photos/UtensilsRack.png";
 
 const slides = [
   { src: living, en: "Living and dining room", fr: "Séjour et salle à manger" },
