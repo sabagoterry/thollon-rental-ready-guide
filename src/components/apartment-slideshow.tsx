@@ -52,7 +52,6 @@ const slides = [
   { src: kitchenSink, en: "Kitchen sink and worktop", fr: "Évier et plan de travail" },
 
   // Double Bedroom
-  { src: dblBedAsItIs, en: "Master double bedroom", fr: "Chambre double principale" },
   { src: dblBedThruWindow, en: "Double bed with mountain light", fr: "Lit double baigné de lumière" },
   { src: moreDblBedWindow, en: "Bedroom aspect", fr: "Vue d'ensemble de la chambre" },
 
@@ -60,7 +59,6 @@ const slides = [
   { src: justTheBunks, en: "Bunk beds", fr: "Lits superposés" },
   { src: bothBunksWindow, en: "Bunk bedroom with window", fr: "Chambre avec lits superposés et fenêtre" },
   { src: bunkRoomThruWindow, en: "Bunk room view", fr: "Perspective chambre lits superposés" },
-  { src: moodyBunksMirror, en: "Bunk room dresser & mirror", fr: "Miroir et rangements" },
 
   // Bathroom & Ensuite
   { src: bathSinkBR, en: "Family bathroom vanity", fr: "Vasque de la salle de bains" },
