@@ -2,14 +2,6 @@ import { useEffect, useState } from "react";
 import { ChevronLeft, ChevronRight, Pause, Play } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useLang } from "@/lib/i18n";
-import living from "@/assets/photos/living.jpg";
-import lounge from "@/assets/photos/lounge.jpg";
-import sofabed from "@/assets/photos/sofabed.jpg";
-import kitchen from "@/assets/photos/kitchen.jpg";
-import master from "@/assets/photos/master.jpg";
-import bunkroom from "@/assets/photos/BunkRoom.jpg";
-import shower from "@/assets/photos/shower-without-air-freshener.jpg";
-import bath from "@/assets/photos/bath-sharp.jpg";
 import balconyBack from "@/assets/photos/BalconyBack.png";
 import bathSinkBR from "@/assets/photos/BathSinkBR.png";
 import bathSinkToiletBR from "@/assets/photos/BathSinkTolietBR.png";
@@ -19,7 +11,6 @@ import bunkRoomThruWindow from "@/assets/photos/BuckRoomThruWindow.png";
 import bureau from "@/assets/photos/Bureau.png";
 import dblBedThruWindow from "@/assets/photos/DblBedAndThruTheWindow.png";
 import dblBedAsItIs from "@/assets/photos/DblBedAsItIs.png";
-import frontDoor from "@/assets/photos/FrontDoor.png";
 import justTheBunks from "@/assets/photos/JustTheBunks.png";
 import justTheSettee from "@/assets/photos/JustTheSettee.png";
 import justTheShowerES from "@/assets/photos/JustTheShowerES.png";
@@ -41,8 +32,6 @@ import tableTellyBureau from "@/assets/photos/TableTellyBureauMirror.png";
 import theFrontDoor from "@/assets/photos/TheFrontDoor.png";
 import theWholeBlock from "@/assets/photos/TheWholeBlock.png";
 import utensilsRack from "@/assets/photos/UtensilsRack.png";
-
-];
 
 const slides = [
   // Exterior & Entrance
