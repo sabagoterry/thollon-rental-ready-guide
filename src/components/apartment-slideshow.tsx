@@ -34,47 +34,59 @@ import utensilsRack from "@/assets/photos/UtensilsRack.png";
 
 const slides = [
   // Exterior & Entrance
-  { src: theWholeBlock, en: "Les Cyclamens chalet building", fr: "Le bâtiment des Cyclamens" },
-  { src: sceneOfTheBlock, en: "Residence and grounds", fr: "La résidence et ses abords" },
-  { src: theFrontDoor, en: "Front entrance", fr: "Entrée principale" },
+  { src: theWholeBlock, en: "Welcome to Les Cyclamens", fr: "Bienvenue aux Cyclamens" },
+  { src: sceneOfTheBlock, en: "Peaceful Alpine Surroundings", fr: "Cadre alpin paisible" },
+  { src: theFrontDoor, en: "Private Mountain Retreat", fr: "Refuge de montagne privé" },
+  { src: theFrontDoor, en: "Step Into Your Chalet Escape", fr: "Entrez dans votre chalet d'évasion" },
 
   // Living & Dining
-  { src: livingRoomCorner, en: "Living and dining area", fr: "Séjour et coin repas" },
-  { src: loungeSpread, en: "Lounge with picture window", fr: "Salon avec grande baie vitrée" },
-  { src: justTheSettee, en: "Comfortable sofa seating", fr: "Canapé confortable" },
-  { src: tableChairsTelly, en: "Dining table and TV corner", fr: "Table à manger et coin télévision" },
-  { src: tableTellyBureau, en: "Dining & Drinks Nook", fr: "Coin repas et boissons" },
-  { src: blackTableCorner, en: "Outside and Chill", fr: "Détente en plein air" },
-  { src: bureau, en: "Fridge and Glasses", fr: "Réfrigérateur et verres" },
+  { src: livingRoomCorner, en: "Warm, Wood-Panelled Living Space", fr: "Espace de vie chaleureux boisé" },
+  {
+    src: loungeSpread,
+    en: "Sun-Drenched Lounge with Mountain Views",
+    fr: "Salon baigné de soleil avec vue sur les montagnes",
+  },
+  { src: justTheSettee, en: "Cosy Up After a Day Outdoors", fr: "Détente au chaud après le grand air" },
+  { src: justTheSettee, en: "Inviting Seating to Unwind", fr: "Assises confortables pour se relaxer" },
+  { src: tableChairsTelly, en: "Entertainment & Dining Hub", fr: "Espace repas et divertissement" },
+  { src: tableChairsTelly, en: "Gather Round for Alpine Feasts", fr: "Table conviviale pour vos repas alpins" },
+  { src: tableTellyBureau, en: "Après-Ski Drinks & Dining Corner", fr: "Coin apéritif et repas après-ski" },
+  { src: blackTableCorner, en: "Al Fresco Balcony Dining", fr: "Repas en plein air sur le balcon" },
+  { src: bureau, en: "Stocked & Ready for Hosting", fr: "Équipé et prêt à vous recevoir" },
 
   // Kitchen
-  { src: utensilsRack, en: "Kitchen cookware and equipment", fr: "Batterie de cuisine et équipements" },
-  { src: kitchenSink, en: "Kitchen sink and worktop", fr: "Évier et plan de travail" },
+  { src: utensilsRack, en: "Fully Equipped Modern Kitchen", fr: "Cuisine moderne entièrement équipée" },
+  { src: kitchenSink, en: "Sleek & Practical Prep Space", fr: "Plan de travail fonctionnel et soigné" },
 
   // Double Bedroom
-  { src: dblBedThruWindow, en: "Double bed with mountain light", fr: "Lit double baigné de lumière" },
-  { src: moreDblBedWindow, en: "Bedroom aspect", fr: "Vue d'ensemble de la chambre" },
+  { src: dblBedThruWindow, en: "Wake Up to Mountain Light", fr: "Réveil face à la lumière des montagnes" },
+  { src: moreDblBedWindow, en: "Serene Primary Bedroom", fr: "Chambre principale paisible" },
+  {
+    src: moreDblBedWindow,
+    en: "Direct Balcony Access & Forest Views",
+    fr: "Accès direct au balcon et vue sur la forêt",
+  },
 
   // Bunk Room
-  { src: justTheBunks, en: "Bunk beds", fr: "Lits superposés" },
-  { src: bothBunksWindow, en: "Bunk bedroom with window", fr: "Chambre avec lits superposés et fenêtre" },
-  { src: bunkRoomThruWindow, en: "Bunk room view", fr: "Perspective chambre lits superposés" },
+  { src: justTheBunks, en: "Cosy Alpine Bunk Room", fr: "Chambre cabine alpine chaleureuse" },
+  { src: bothBunksWindow, en: "Bright, Wood-Clad Kids' Quarters", fr: "Chambre lumineuse habillée de bois" },
+  { src: bunkRoomThruWindow, en: "Snug Sleeping Space for Guests", fr: "Espace nuit douillet pour les invités" },
 
   // Bathroom & Ensuite
-  { src: bathSinkBR, en: "Family bathroom vanity", fr: "Vasque de la salle de bains" },
-  { src: bathSinkToiletBR, en: "Family bathroom", fr: "Salle de bains familiale" },
-  { src: justTheShowerES, en: "Ensuite shower", fr: "Douche de la salle d’eau privative" },
-  { src: showerHeadES, en: "Shower detail", fr: "Détail de la douche" },
-  { src: sinkMirrorWallES, en: "Ensuite basin and mirror", fr: "Vasque et miroir attenants" },
-  { src: mirrorSinkShowerES, en: "Ensuite shower room overview", fr: "Vue d'ensemble de la salle d’eau" },
+  { src: bathSinkBR, en: "Fresh & Modern Family Bathroom", fr: "Salle de bains familiale moderne" },
+  { src: bathSinkToiletBR, en: "Full Bath for Post-Slope Soaks", fr: "Baignoire idéale après le ski" },
+  { src: bathSinkToiletBR, en: "Bright, Tiled Family Suite", fr: "Salle de bains carrelée et lumineuse" },
+  { src: justTheShowerES, en: "Sleek Walk-In Ensuite Shower", fr: "Douche à l'italienne privative" },
+  { src: showerHeadES, en: "Contemporary Chrome Fixtures", fr: "Robinetterie chromée contemporaine" },
+  { src: sinkMirrorWallES, en: "Illuminated Ensuite Vanity", fr: "Meuble vasque éclairé" },
+  { src: mirrorSinkShowerES, en: "Private Ensuite Shower Room", fr: "Salle d'eau privative" },
 
   // Balconies & Mountain Views
-  { src: longBalcony, en: "South-facing front balcony", fr: "Balcon avant exposé sud" },
-  { src: tableChairsBalcony, en: "Balcony dining with mountain views", fr: "Repas sur le balcon face aux montagnes" },
-  { src: tableChairsClouds, en: "Alpine cloudscape from the balcony", fr: "Vue sur les sommets depuis le balcon" },
-  { src: balconyBack, en: "North-facing rear balcony", fr: "Balcon arrière exposé nord" },
+  { src: longBalcony, en: "Expansive South-Facing Sun Terrace", fr: "Vaste terrasse ensoleillée plein sud" },
+  { src: tableChairsBalcony, en: "Dine Outdoors Against Mountain Views", fr: "Repas en extérieur face aux montagnes" },
+  { src: tableChairsClouds, en: "Soak Up the Panoramic Alpine Vistas", fr: "Profitez des panoramas alpins" },
+  { src: balconyBack, en: "Tranquil Forest-Facing Rear Balcony", fr: "Balcon arrière paisible face à la forêt" },
 ];
-
 export function ApartmentSlideshow() {
   const { tr } = useLang();
   const [index, setIndex] = useState(0);
