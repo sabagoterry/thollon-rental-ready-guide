@@ -469,7 +469,7 @@ function Index() {
             </div>
           </div>
 
-          <div className="mt-28 flex flex-wrap items-end justify-center gap-x-10 gap-y-6">
+          <div className="mt-10 md:mt-28 flex flex-wrap items-end justify-center gap-x-10 gap-y-6">
             {[
               { id: "parking", icon: parkingIcon, detail: tr("Free on site", "Gratuit sur place") },
               {
