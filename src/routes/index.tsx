@@ -399,13 +399,14 @@ function Index() {
           </div>
         </div>
       </section>
-      <section className="relative flex flex-col md:min-h-[70vh] overflow-hidden">
-        {/* Mobile: Full photo displayed at its natural ratio */}
-        <div className="md:hidden w-full aspect-[11/7] overflow-hidden">
+
+      <section className="relative flex flex-col md:min-h-[70vh] overflow-hidden band-deep md:bg-transparent">
+        {/* Mobile: Full photo displayed at its exact source ratio so all balconies, roof and stairs fit */}
+        <div className="relative w-full aspect-[1102/733] overflow-hidden md:hidden">
           <img
             src={buildingMobile}
             alt={tr("Les Cyclamens apartment building", "La résidence Les Cyclamens")}
-            className="h-full w-full object-cover object-top"
+            className="h-full w-full object-cover object-center"
           />
         </div>
 
@@ -421,7 +422,7 @@ function Index() {
         </picture>
         <div className="bg-overlay absolute inset-0 hidden md:block" />
 
-        <div className="relative mx-auto flex w-full max-w-full flex-col justify-between px-8 pt-24 pb-6 text-primary-foreground">
+        <div className="relative mx-auto flex w-full max-w-full flex-col justify-between px-6 pt-8 pb-8 md:px-8 md:pt-24 md:pb-6 text-primary-foreground">
           <div className="grid grid-cols-1 items-start gap-12 lg:grid-cols-2 lg:gap-16">
             {/* Left Column */}
             <div className="max-w-xl">
